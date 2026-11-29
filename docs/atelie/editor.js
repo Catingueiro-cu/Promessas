@@ -71,7 +71,7 @@ function renderTheme() {
   const hue = metalHues[select.value];
   card.style.setProperty('--metal-filter', customMetal || select.value === 'Técnica Geral' ? 'none' : hue === undefined ? 'grayscale(1)' :
     'grayscale(1) sepia(.4) hue-rotate(' + hue + 'deg) saturate(1.4375)');
-  const useInitial = select.value !== 'Ardoclama' && !seal.src.startsWith('blob:');
+  const useInitial = !seal.hasAttribute('src');
   fallback.textContent = select.value === 'Técnica Geral' ? '◇' : select.value[0];
   fallback.hidden = !useInitial;
   seal.hidden = useInitial;
@@ -255,7 +255,7 @@ const restoreAsset = {};
 const studioOrigin = location.origin;
 let studioLink = null;
 let restoringDraft = false;
-for (const [id, original] of Object.entries({art: 'ardoclama.webp', symbol: 'selo.webp', texture: null, 'texture-back': null})) {
+for (const [id, original] of Object.entries({art: null, symbol: null, texture: null, 'texture-back': null})) {
   const input = document.getElementById(id);
   const preview = document.getElementById(id + '-preview');
   const restore = document.querySelector('[data-restore="' + id + '"]');
@@ -267,11 +267,9 @@ for (const [id, original] of Object.entries({art: 'ardoclama.webp', symbol: 'sel
     activeUrl = isUpload ? src : undefined;
     if (src) preview.src = src;
     else preview.removeAttribute('src');
-    if (opacity) {
-      preview.hidden = !src;
-      restore.disabled = !src;
-      opacity.disabled = !src;
-    }
+    preview.hidden = !src;
+    restore.disabled = !src;
+    if (opacity) opacity.disabled = !src;
     if (id === 'symbol') renderTheme();
   }
   restoreAsset[id] = file => {
@@ -312,7 +310,7 @@ for (const [id, original] of Object.entries({art: 'ardoclama.webp', symbol: 'sel
     replaceImage(original, false);
     delete cardAssets[id];
     saveDraft();
-    status.textContent = opacity ? 'Textura removida.' : id === 'art' ? 'Ilustração do modelo restaurada.' : 'Símbolo do modelo restaurado.';
+    status.textContent = opacity ? 'Textura removida.' : id === 'art' ? 'Ilustração removida.' : 'Símbolo removido.';
   });
 }
 for (const id of ['texture', 'texture-back']) {
