@@ -53,7 +53,6 @@
 @media print{.preview{padding-top:27px}}
 
 .element-badge .seal{mix-blend-mode:normal;z-index:1;filter:drop-shadow(0 0 1px #fff5dc)}
-.element-badge .seal[src="selo.webp"]{border-radius:50%}
 .element-badge .seal-text{z-index:1;color:#fff6e3;text-shadow:0 1px 2px #39251a,0 0 2px #39251a}
 
 .card{margin-top:28px}
@@ -66,6 +65,14 @@ main{max-width:1440px;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr)}
 .editor label{margin-top:4px}
 .editor input[type=file]{width:100%}
 }
+.art[hidden],.element-badge .seal[hidden]{display:none}
+#studio-dialog{width:min(1120px,calc(100% - 2rem));height:min(880px,calc(100dvh - 2rem));max-width:none;max-height:none;box-sizing:border-box;padding:0;border:1px solid #b79e88;border-radius:10px;background:#faf7ef;color:#292721;overflow:hidden}
+#studio-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#studio-dialog::backdrop{background:#211b18b8}
+.studio-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1rem}
+.studio-dialog-head h2{font-size:1.25rem;margin:0}
+#studio-frame{display:block;width:100%;height:100%;min-height:0;border:0;background:#10191a}
+@media(max-width:600px){#studio-dialog{width:calc(100% - 1rem);height:calc(100dvh - 1rem)}}
 </style>
 <header><span>Promessas ao Mar</span><h1>Ateliê de Cartas de Niru</h1></header>
 <main>
@@ -95,8 +102,8 @@ main{max-width:1440px;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr)}
 <div><label for="badge-color-mode">Fundo do losango</label><select id="badge-color-mode"><option value="theme">Acompanhar a cor da carta</option><option value="solid">Cor sólida</option></select></div>
 <div id="badge-color-picker" hidden><label for="badge-color">Escolher cor do losango</label><input type="color" id="badge-color" value="#efe0c3"></div>
 </div>
-<div class="upload"><label for="art">Ilustração</label><input id="art" type="file" accept="image/*"><br><button type="button" data-restore="art">Restaurar ilustração do modelo</button></div>
-<div class="upload"><label for="symbol">Símbolo do elemento</label><input id="symbol" type="file" accept="image/*"><br><button type="button" data-restore="symbol">Restaurar símbolo do modelo</button></div>
+<div class="upload"><label for="art">Ilustração</label><input id="art" type="file" accept="image/*"><br><button type="button" data-restore="art" disabled>Remover ilustração</button></div>
+<div class="upload"><label for="symbol">Símbolo do elemento</label><input id="symbol" type="file" accept="image/*"><br><button type="button" data-restore="symbol" disabled>Remover símbolo</button></div>
 <div class="upload">
 <label for="texture">Textura frontal</label>
 <a class="texture-link" href="https://texturelabs.org/" target="_blank" rel="noopener">Escolher textura no Texturelabs</a><br>
@@ -122,13 +129,13 @@ main{max-width:1440px;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr)}
 <div class="element-badge">
   <span class="badge-paper" aria-hidden="true"></span>
   <img class="badge-frame" src="losango-elemental.png" alt="">
-  <img class="seal" id="symbol-preview" src="selo.webp" alt="">
+  <img class="seal" id="symbol-preview" hidden alt="">
   <span class="seal-text" hidden aria-hidden="true"></span>
 </div>
 <div class="card-surface"><img id="texture-back-preview" class="card-texture" alt="" hidden><img id="texture-preview" class="card-texture" alt="" hidden></div>
 <div class="card-content">
 <div class="card-head"><h3 class="title"><span class="title-ink" data-field="name"></span></h3></div>
-<img class="art" id="art-preview" src="ardoclama.webp" alt="Ilustração do talento">
+<img class="art" id="art-preview" hidden alt="Ilustração do talento">
 <div class="rules"><div class="meta"><span data-field="type"></span><span data-field="tier"></span><span id="action-mark" hidden></span></div><div id="trait-list" class="traits" hidden></div><div class="copy" data-field="rules"></div></div>
 <p class="folio" data-field="element"></p>
 </div>
