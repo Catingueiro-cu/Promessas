@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ateliê de Cartas de Niru</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ece7dc;color:#292721;font:16px system-ui,sans-serif}header{background:#252724;color:#faf1df;padding:25px max(5vw,20px);border-bottom:3px solid #a04c36}header span{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#e8c2a5}h1,h2{font-family:Georgia,serif;margin:.3em 0}h1{font-size:clamp(2rem,4vw,3rem);font-weight:normal}main{max-width:1140px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:28px;padding:30px 20px;align-items:start}.editor,.preview{padding:24px;border:1px solid #cfc4b4;background:#faf7ef}.preview{background:#ddd6c8}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}h2{font-size:1.6rem}label{display:block;font-size:.9rem;font-weight:650;margin:14px 0 6px}input,textarea,select,button{font:inherit}input:not([type=file]),textarea,select{width:100%;border:1px solid #aa9d8d;background:#fffdf8;color:inherit;padding:10px;border-radius:4px}textarea{min-height:130px;resize:vertical}input[type=file]{max-width:100%;font-size:.9rem}input::file-selector-button,button{border:1px solid #8d4331;border-radius:4px;background:#fff8ed;color:#71301f;padding:8px 11px;cursor:pointer}button:hover,input::file-selector-button:hover{background:#f3dfca}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.upload{padding:4px 0 10px;border-bottom:1px solid #ddd2c3}.upload button{padding:4px 8px;margin-top:7px;font-size:.85rem}.status{min-height:1.5em;font-size:.9rem;color:#71301f}.card{container-type:inline-size;margin:auto;width:min(100%,430px);background:radial-gradient(ellipse at 30% 10%,#fff3d9,#efe0c3);border:5px double #843c29;color:#291d16;box-shadow:0 10px 26px #49331930;font-family:Georgia,serif;overflow-wrap:anywhere}.card-head{display:grid;grid-template-columns:20% 1fr;align-items:center;gap:4%;padding:5%;background:repeating-linear-gradient(145deg,transparent 0 28px,#91583a0d 29px 30px,transparent 31px 62px)}.seal{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}.element{font-size:3.3cqw;color:#823821;letter-spacing:.09em;text-transform:uppercase}.title{font-size:8cqw;line-height:.98;margin:.24em 0 0;text-transform:uppercase}.art{display:block;width:100%;aspect-ratio:1.72;object-fit:cover;border-block:3px double #843c29}.rules{padding:5%;min-height:42cqw}.meta{display:flex;flex-wrap:wrap;gap:6px 14px;padding-bottom:8px;border-bottom:1px solid #ad7659;color:#71301f;font:bold 3.1cqw system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em}.copy{font-size:4.5cqw;line-height:1.45;white-space:pre-wrap;margin:12px 0}.folio{margin:0 5% 5%;border-top:1px solid #ad7659;padding-top:10px;text-align:center;letter-spacing:.18em;font-size:2.8cqw} @media(max-width:740px){main{grid-template-columns:1fr}.editor,.preview{padding:16px}}@media print{body,.preview{background:white}header,.editor,.section-head{display:none}main,.preview{display:block;margin:0;padding:0;border:0}.card{box-shadow:none;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.exports{display:flex;flex-wrap:wrap;gap:8px}
+.card{--ink:#843c29;--soft:#ad7659;--paper:#fff3d9;--shade:#efe0c3;--detail:none;border-color:var(--ink)}
+.card-surface{position:absolute;inset:0;pointer-events:none;clip-path:polygon(12.5% 4%,87.5% 4%,94.7% 9.8%,94.7% 72.5%,92% 74.5%,92% 88.7%,91.2% 90.9%,89.5% 92.4%,86% 93.4%,14% 93.4%,10.5% 92.4%,8.8% 90.9%,8% 88.7%,8% 74.5%,5.3% 72.5%,5.3% 9.8%);background:var(--detail),radial-gradient(ellipse at 50% 46%,transparent 48%,#5130160f 100%),radial-gradient(ellipse at 7% 97%,#9059220c,transparent 48%),radial-gradient(ellipse at 82% 3%,#fffaf153,transparent 38%),radial-gradient(ellipse at 30% 10%,var(--paper),var(--shade))}
+.card-head{background:repeating-linear-gradient(145deg,transparent 0 28px,#55402c12 29px 30px,transparent 31px 62px)}
+.element,.meta{color:var(--ink)}.art{border-color:var(--ink)}.meta,.folio{border-color:var(--soft)}
+.seal-text{color:var(--ink);border:2px solid;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;font-size:7cqw}.seal-text[hidden]{display:none}
+
+.card[data-title-size="small"] .title{font-size:6cqw}
+.card[data-title-size="large"] .title{font-size:9.5cqw}
+.card[data-title-size="xl"] .title{font-size:11cqw}
+.meta{align-items:center;gap:5px 8px}
+#action-mark{color:var(--ink);white-space:nowrap;line-height:1;margin-inline-start:auto}
+#action-mark svg{height:3.8cqw;width:auto;vertical-align:middle}
+.traits{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px;min-width:0;font:650 3.4cqw system-ui,sans-serif}
+.traits[hidden]{display:none}
+.trait{padding:2px 6px;background:var(--ink);border:1px solid var(--soft);color:white}
+
+.card{position:relative;isolation:isolate}
+.card-texture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.texture-link{display:inline-block;margin:0 0 8px;color:#71301f;font-size:.9rem}
+.texture-opacity{width:100%;accent-color:#843c29}
+
+.card{border:0;background:none;box-shadow:none;aspect-ratio:1054 / 1492}
+.card-content{position:relative;padding:8% 10.5% 11%}
+.card-frame{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill;z-index:2;pointer-events:none}
+.card-head{padding:3% 0 5%}
+.card .rules{padding-inline:0}
+
+.card-frame{clip-path:polygon(0 0,44% 0,44% 7.5%,56% 7.5%,56% 0,100% 0,100% 100%,0 100%)}
+.frame-bridge{position:absolute;z-index:2;top:3.15%;left:43.8%;width:12.4%;height:1.7%;background:linear-gradient(#39251a 8%,#ac7d47 25%,#fae1ae 44%,#b3804d 67%,#39251a 90%)}
+.element-badge{position:absolute;z-index:3;left:50%;top:-20px;transform:translateX(-50%);width:20%;aspect-ratio:1;display:grid;place-items:center}
+.badge-paper,.badge-frame{position:absolute;inset:0;width:100%;height:100%}
+.badge-paper{background:var(--badge-fill,linear-gradient(145deg,var(--paper),var(--shade)));clip-path:polygon(50% 8%,92% 50%,50% 92%,8% 50%)}
+.element-badge .seal,.element-badge .seal-text{position:relative;width:46%;font-size:5.4cqw;border:0}
+.card-head{display:flex;justify-content:center;text-align:center;background:none;padding:9% 0 5%}
+.card-head .title{margin:0;max-width:100%;padding:.22em .48em .27em;background:linear-gradient(var(--paper),var(--shade));border-block:1px solid var(--soft);clip-path:polygon(0 0,100% 0,97% 50%,100% 100%,0 100%,3% 50%);color:#352418}
+.card .folio{text-transform:uppercase;color:var(--ink)}
+.copy p,.copy blockquote{margin:0 0 .65em}.copy > :last-child{margin-bottom:0}.copy blockquote{border-inline-start:2px solid var(--soft);padding-inline-start:.65em;font-style:italic}
+
+.card-frame,.badge-frame,.frame-bridge{filter:var(--metal-filter,grayscale(1))}
+.copy{font-size:var(--rules-size,4.5cqw)}
+
+.title-ink{color:var(--title-ink,#352418)}
+.card[data-title-color="rainbow"] .title-ink{display:inline-block;background:linear-gradient(90deg,#f85e76,#ff963d,#f5c943,#50c989,#54adf8,#bc83ed);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.55px #32221a;paint-order:stroke fill}
+@media print{.preview{padding-top:27px}}
+
+.element-badge .seal{mix-blend-mode:normal;z-index:1;filter:drop-shadow(0 0 1px #fff5dc)}
+.element-badge .seal[src="selo.webp"]{border-radius:50%}
+.element-badge .seal-text{z-index:1;color:#fff6e3;text-shadow:0 1px 2px #39251a,0 0 2px #39251a}
+
+.card{margin-top:28px}
+@media print{.card{margin-top:0}}
+#markdown-help{display:block}
+@media screen and (min-width:741px){
+main{max-width:1440px;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr)}
+.editor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.editor > h2,.editor > .row,.editor > .wide,.editor > .status{grid-column:1/-1}
+.editor label{margin-top:4px}
+.editor input[type=file]{width:100%}
+}
+</style>
+<header><span>Promessas ao Mar</span><h1>Ateliê de Cartas de Niru</h1></header>
+<main>
+<section class="editor" aria-labelledby="edit-heading">
+<h2 id="edit-heading">Editar carta</h2>
+<div><label for="name">Nome do talento</label><input id="name" value="Num Estalo"></div>
+<div class="row">
+<div><label for="title-color-mode">Cor do nome do talento</label><select id="title-color-mode"><option value="solid">Cor sólida</option><option value="rainbow">Gradiente arco-íris</option></select></div>
+<div id="title-color-picker"><label for="title-color">Escolher cor</label><input type="color" id="title-color" value="#352418"></div>
+</div>
+<div><label for="title-size">Tamanho do nome</label><select id="title-size">
+<option value="small">Pequeno</option><option value="medium" selected>Médio</option><option value="large">Grande</option><option value="xl">Extra grande</option>
+</select></div>
+
+<div class="row"><div><label for="element">Elemento</label><select id="element"></select></div><div><label for="tier">Nível mínimo</label><input id="tier" inputmode="numeric" placeholder="Ex. 5"></div></div>
+<div><label for="type">Categoria</label><input id="type" value="Técnica elemental"></div>
+<div><label for="action">Ações</label><select id="action">
+<option value="na">N/A</option><option value="passive">Passiva</option><option value="1">1 ação</option><option value="2">2 ações</option><option value="3">3 ações</option><option value="free">Ação livre</option>
+</select></div>
+<div><label for="traits">Traços</label><input id="traits" placeholder="Ex. Fogo, Elemental, Manipulação"></div>
+<div class="row">
+<div><label for="rules-size">Tamanho do texto</label><select id="rules-size"><option value="3.7">Pequeno</option><option value="4.5" selected>Médio</option><option value="5.3">Grande</option><option value="6.2">Extra grande</option></select></div>
+<div><label for="selection-size">Tamanho da seleção</label><select id="selection-size"><option value="">Escolher tamanho</option><option value="0">Padrão da carta</option><option value="3.7">Pequeno</option><option value="4.5">Médio</option><option value="5.3">Grande</option><option value="6.2">Extra grande</option></select></div>
+</div>
+<div class="wide"><label for="rules">Texto da carta</label><textarea id="rules" aria-describedby="markdown-help">Uma onda de fogo se abre ao redor do alvo.</textarea><small id="markdown-help">Markdown: **negrito**, *itálico* e &gt; citação no início da linha. Selecione texto para mudar só o tamanho do trecho.</small></div>
+<div class="row">
+<div><label for="badge-color-mode">Fundo do losango</label><select id="badge-color-mode"><option value="theme">Acompanhar a cor da carta</option><option value="solid">Cor sólida</option></select></div>
+<div id="badge-color-picker" hidden><label for="badge-color">Escolher cor do losango</label><input type="color" id="badge-color" value="#efe0c3"></div>
+</div>
+<div class="upload"><label for="art">Ilustração</label><input id="art" type="file" accept="image/*"><br><button type="button" data-restore="art">Restaurar ilustração do modelo</button></div>
+<div class="upload"><label for="symbol">Símbolo do elemento</label><input id="symbol" type="file" accept="image/*"><br><button type="button" data-restore="symbol">Restaurar símbolo do modelo</button></div>
+<div class="upload">
+<label for="texture">Textura frontal</label>
+<a class="texture-link" href="https://texturelabs.org/" target="_blank" rel="noopener">Escolher textura no Texturelabs</a><br>
+<input id="texture" type="file" accept="image/*"><br>
+<label for="texture-opacity">Intensidade <output id="texture-percent" for="texture-opacity">24%</output></label>
+<input id="texture-opacity" class="texture-opacity" type="range" min="0" max="100" value="24" disabled>
+<button type="button" data-restore="texture" disabled>Remover textura</button>
+</div>
+<div class="upload">
+<label for="texture-back">Textura traseira</label>
+<input id="texture-back" type="file" accept="image/*"><br>
+<label for="texture-back-opacity">Intensidade <output id="texture-back-percent" for="texture-back-opacity">24%</output></label>
+<input id="texture-back-opacity" class="texture-opacity" type="range" min="0" max="100" value="24" disabled>
+<button type="button" data-restore="texture-back" disabled>Remover textura traseira</button>
+</div>
+<p role="status" class="status"></p><p id="draft-status" role="status"></p>
+</section>
+<section class="preview" aria-labelledby="preview-heading">
+<div class="section-head"><h2 id="preview-heading">Prévia ao vivo</h2><div class="exports"><button type="button" id="png">Baixar PNG</button><button type="button" id="send-studio">Enviar ao compêndio</button><button type="button" id="pick-studio">Importar do compêndio</button><button type="button" id="print">Imprimir / PDF</button></div></div>
+<article class="card">
+<img class="card-frame" src="moldura-ilustrada.png" alt="">
+<span class="frame-bridge" aria-hidden="true"></span>
+<div class="element-badge">
+  <span class="badge-paper" aria-hidden="true"></span>
+  <img class="badge-frame" src="losango-elemental.png" alt="">
+  <img class="seal" id="symbol-preview" src="selo.webp" alt="">
+  <span class="seal-text" hidden aria-hidden="true"></span>
+</div>
+<div class="card-surface"><img id="texture-back-preview" class="card-texture" alt="" hidden><img id="texture-preview" class="card-texture" alt="" hidden></div>
+<div class="card-content">
+<div class="card-head"><h3 class="title"><span class="title-ink" data-field="name"></span></h3></div>
+<img class="art" id="art-preview" src="ardoclama.webp" alt="Ilustração do talento">
+<div class="rules"><div class="meta"><span data-field="type"></span><span data-field="tier"></span><span id="action-mark" hidden></span></div><div id="trait-list" class="traits" hidden></div><div class="copy" data-field="rules"></div></div>
+<p class="folio" data-field="element"></p>
+</div>
+</article></section>
+</main>
+<dialog id="studio-dialog" aria-labelledby="studio-dialog-title">
+  <div class="studio-dialog-head"><h2 id="studio-dialog-title"></h2><button type="button" id="close-studio">Fechar</button></div>
+  <iframe id="studio-frame" title="Estúdio do compêndio"></iframe>
+</dialog>
+<script src="card-png.js"></script>
+<script src="editor.js"></script>
+</html>

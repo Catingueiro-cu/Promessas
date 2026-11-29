@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><base href="./">
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com blob:; img-src 'self' https: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1719">
+  <title>Aspectos de Niru | Promessas ao Mar</title>
+  <meta name="description" content="Compêndio de regras e talentos elementais de Promessas ao Mar.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="./" class="brand"><span class="compass" aria-hidden="true">✧</span> Promessas ao Mar</a>
+      <nav aria-label="Seções do compêndio">
+        <button type="button" class="nav active" data-view="talentos">Talentos Elementais</button>
+        <button type="button" class="nav" data-view="gerais">Técnicas Gerais</button>
+        <button type="button" class="nav" data-view="regras">Regras</button>
+        <button type="button" class="nav" data-view="paths">Paths e Juramentos</button>
+        <a id="site-mode" class="mode" href="estudio/" hidden>Estúdio</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">COMPÊNDIO DE PROMESSAS AO MAR · V2</p>
+        <h1>Aspectos de Niru</h1>
+        <p class="subtitle">Regras de afinidade e talentos elementais, organizados por nível.</p>
+      </div>
+      <div class="ornament" aria-hidden="true"><span>✧</span></div>
+    </div>
+  </section>
+  <main class="wrap">
+    <p id="status" role="status"></p>
+    <section id="access" hidden></section>
+    <div id="studio-actions" class="display-switch" hidden>
+      <a href="atelie/" class="primary">Abrir Ateliê</a>
+      <button id="backup-cards" type="button">Baixar backup ZIP</button>
+      <button id="publish-cards" type="button" class="primary">Publicar para os jogadores</button>
+    </div>
+    <section id="atelier-transfer" class="rules" hidden></section>
+    <section id="talentos" hidden>
+      <div class="toolbar">
+        <div><h2 id="catalog-title">Talentos elementais</h2><p id="catalog-help">Escolha os elementos para comparar.</p></div>
+        <button id="new-talent" class="primary" type="button" hidden>Adicionar talento</button>
+      </div>
+      <div class="filters">
+        <label><span id="search-label">Buscar talento</span><input id="search" type="search" placeholder="Nome, efeito ou traço"></label>
+        <label>Nível<select id="level"><option value="">Todos os níveis</option></select></label>
+      </div>
+      <div id="talent-display" class="display-switch" role="group" aria-label="Visualização dos talentos">
+        <button type="button" data-display="text" aria-pressed="false">Texto</button>
+        <button type="button" data-display="cards" aria-pressed="true">Cartas</button>
+      </div>
+      <div id="elements" class="chips" aria-label="Filtrar elementos"></div>
+      <p id="count" class="muted count" aria-live="polite"></p>
+      <div id="grid"></div>
+    </section>
+    <section id="regras" hidden></section>
+    <section id="gerais" hidden></section>
+    <section id="paths" hidden></section>
+  </main>
+  <footer class="wrap">Promessas ao Mar <span>✧</span> <a id="archive-link" href="arquivo/">Arquivo do catálogo anterior</a></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button id="close-dialog" type="button" aria-label="Fechar">×</button></div>
+    <div id="dialog-body"></div>
+    <p id="dialog-status" role="status"></p>
+  </dialog>
+</body>
+</html>

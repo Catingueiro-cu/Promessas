@@ -1,0 +1,89 @@
+{
+  "rules": "Aspectos de Niru é uma progressão paralela à classe de Pathfinder 2e. Todos os personagens recebem as mesmas escolhas de avanço e podem investi-las em técnicas elementais, Técnicas Gerais ou numa combinação das duas.\n\n### Criação do personagem\n\n| Como você começa | O que recebe no 1º nível |\n| --- | --- |\n| Uma afinidade | Base Kinesis do elemento principal e uma técnica elemental de 1º nível. |\n| Duas afinidades | Base Kinesis e uma técnica de 1º nível do elemento principal, mais Base Kinesis do secundário. |\n| Sem afinidade | Uma Técnica Geral de 1º nível. A proposta em teste concede também uma perícia treinada à escolha. |\n\n**Base Kinesis** permite manipular o material do próprio elemento. Se você começou com duas afinidades, pode investir a escolha do 3º nível na primeira técnica da afinidade secundária. Se começou com uma só, pode usar essa escolha para abrir a segunda afinidade e obter sua Base Kinesis e uma técnica de 1º nível.\n\n### Progressão e patamares\n\n| Níveis do personagem | Escolhas de avanço |\n| --- | --- |\n| 1, 5, 9, 13 e 17 | Uma escolha de avanço em cada marco e acesso a um novo patamar na afinidade principal. |\n| 3, 7, 11 e 15 | Uma escolha de avanço em cada nível para ampliar o repertório dentro dos patamares acessíveis. No 3º nível também é possível abrir a afinidade secundária ou aprender sua primeira técnica. |\n\nA **afinidade secundária** fica um patamar atrás da principal. Quando a principal tem acesso a técnicas de 9º nível, a secundária tem acesso às de 5º.\n\nO **nível do personagem** é a referência para a CD elemental compartilhada. O **patamar de domínio** define quais técnicas você pode aprender e quando entram as melhorias indicadas no texto de cada técnica.\n\nA fórmula completa da CD e do bônus de ataque elemental está em aberto.\n\n### Distribuição do catálogo elemental\n\n| Nível mínimo | Técnicas por elemento |\n| --- | --- |\n| 1 | 5 |\n| 5 | 4 |\n| 9 | 3, incluindo um Path puro |\n| 13 | 2 |\n| 17 | 2 |\n\nA distribuição prevê 16 técnicas por elemento e 128 no catálogo elemental completo.",
+  "general": "As Técnicas Gerais usam as **mesmas escolhas de avanço** que as técnicas elementais. Personagens sem afinidade podem investir toda a progressão nelas. Personagens com afinidade podem combinar as duas opções.\n\nO atributo é um **pré-requisito de aprendizado**. **+2** é o ponto de partida em teste para as técnicas iniciais. Quando a técnica modifica uma ação existente, ela pode aproveitar a rolagem dessa ação.\n\nA proposta prevê **uma técnica inicial de 1º nível por atributo** e opções de **9º nível** com peso semelhante ao de um Path puro. O catálogo avançado está em aberto.\n\n### Exemplos de efeitos iniciais\n\n| Atributo | Exemplo |\n| --- | --- |\n| Força | Ampliar a distância de um Empurrão bem-sucedido. |\n| Destreza | Dar um arranque e cruzar uma abertura rapidamente. |\n| Constituição | Manter o fôlego sob esforço prolongado. |\n| Inteligência | Identificar uma fraqueza e indicar a brecha a um aliado. |\n| Sabedoria | Antecipar uma ameaça e ajudar alguém a se reposicionar. |\n| Carisma | Ajudar um aliado abalado a recuperar a compostura. |",
+  "paths": "### Paths puros\n\nUm Path puro aprofunda a **afinidade principal** e é uma escolha do catálogo elemental a partir do **9º nível**. Cada elemento tem uma vaga para Path puro entre suas três técnicas de 9º nível. **Azure Flames**, de Ardoclama, é o exemplo de referência.\n\n### Paths híbridos\n\nUm Path híbrido combina afinidades e é conquistado como **recompensa de campanha**. Para recebê-lo, o personagem precisa conhecer **ao menos uma técnica de cada elemento exigido**. A Base Kinesis dá acesso à manipulação do elemento. A primeira técnica cumpre o requisito de domínio.\n\n### Juramentos\n\nUm Juramento é uma **miniclasse narrativa com árvore fixa**. O vínculo se constrói em jogo e avança em três marcos.\n\n| Marco | Talentos concedidos |\n| --- | --- |\n| Primeiro | 3 |\n| Segundo | 2 |\n| Último | 1 |\n\nCada Juramento tem **até duas habilidades ativas** entre seus seis talentos. Os marcos narrativos de cada Juramento ainda estão em aberto.",
+  "attributes": [
+    {
+      "name": "Força",
+      "icon": "◇",
+      "color": "#deb97d"
+    },
+    {
+      "name": "Destreza",
+      "icon": "◇",
+      "color": "#deb97d"
+    },
+    {
+      "name": "Constituição",
+      "icon": "◇",
+      "color": "#deb97d"
+    },
+    {
+      "name": "Inteligência",
+      "icon": "◇",
+      "color": "#deb97d"
+    },
+    {
+      "name": "Sabedoria",
+      "icon": "◇",
+      "color": "#deb97d"
+    },
+    {
+      "name": "Carisma",
+      "icon": "◇",
+      "color": "#deb97d"
+    }
+  ],
+  "revision": "initial",
+  "talents": [],
+  "elements": [
+    {
+      "name": "Ardoclama",
+      "icon": "♨",
+      "color": "#f09a70",
+      "notes": "Calor, ambição e consumo."
+    },
+    {
+      "name": "Gelatroz",
+      "icon": "❄",
+      "color": "#8cccff",
+      "notes": "Frio, permanência e estagnação."
+    },
+    {
+      "name": "Ventabruma",
+      "icon": "≋",
+      "color": "#78dbbb",
+      "notes": "Vento, liberdade e movimento."
+    },
+    {
+      "name": "Trovassombro",
+      "icon": "ϟ",
+      "color": "#f8d181",
+      "notes": "Instabilidade, estrondo e energia."
+    },
+    {
+      "name": "Ferrovítreo",
+      "icon": "◇",
+      "color": "#c0b9b0",
+      "notes": "Matéria moldada por mãos mortais, entre a dureza do ferro e a fragilidade do vidro."
+    },
+    {
+      "name": "Lacerangue",
+      "icon": "♦",
+      "color": "#f889a2",
+      "notes": "Sangue, vitalidade e sacrifício."
+    },
+    {
+      "name": "Lumivério",
+      "icon": "☼",
+      "color": "#f6dd99",
+      "notes": "Luz, verdade e revelação."
+    },
+    {
+      "name": "Umbranima",
+      "icon": "☾",
+      "color": "#bdabfc",
+      "notes": "Sombra, alma e a forma dos pensamentos e desejos."
+    }
+  ]
+}
