@@ -34,8 +34,20 @@
       "color": "#deb97d"
     }
   ],
-  "revision": "initial",
-  "talents": [],
+  "revision": "2d9d618b-bc43-4a38-97a0-796254b56efc",
+  "talents": [
+    {
+      "title": "Num Estalo",
+      "element": "Ardoclama",
+      "level": 1,
+      "action": "",
+      "traits": "",
+      "body": "Uma onda de fogo se abre ao redor do alvo.",
+      "id": "41874b3c-3cc7-491e-a1df-048baafc42ac",
+      "kind": "elemental",
+      "cardId": "0357ce86-a9e2-496e-bc0b-3cc521096142"
+    }
+  ],
   "elements": [
     {
       "name": "Ardoclama",
