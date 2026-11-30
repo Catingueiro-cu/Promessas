@@ -34,18 +34,62 @@
       "color": "#deb97d"
     }
   ],
-  "revision": "2d9d618b-bc43-4a38-97a0-796254b56efc",
+  "revision": "c9e5e339-9907-46e8-be07-ee4f3e76f73f",
   "talents": [
     {
-      "title": "Num Estalo",
+      "title": "Palma de Fogo",
       "element": "Ardoclama",
       "level": 1,
-      "action": "",
-      "traits": "",
-      "body": "Uma onda de fogo se abre ao redor do alvo.",
-      "id": "41874b3c-3cc7-491e-a1df-048baafc42ac",
+      "action": "1 ação",
+      "traits": "Fogo, Manipulate",
+      "body": "Você estende sua palma e manifesta um cone de fogo de 3 metros. Criaturas na área sofrem 1d6 de dano de fogo com um Save Básico de Reflexos.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano aumenta para 2d6.\n> **Nível 9:** O dano aumenta para 3d6.",
+      "id": "8c9ba21c-8121-465d-9ed9-64bb43c691a9",
       "kind": "elemental",
-      "cardId": "0357ce86-a9e2-496e-bc0b-3cc521096142"
+      "cardId": "5188925a-1fbe-45e5-8ae9-f0085ce8ee4f"
+    },
+    {
+      "title": "Repulsão flamejante",
+      "element": "Ardoclama",
+      "level": 1,
+      "action": "2 ações",
+      "traits": "Fogo",
+      "body": "Você emana uma onda de fogo que empurra inimigos adjacentes a você para longe. Criaturas na área devem realizar um Save de Fortitude.\n\n> **Sucesso:** A criatura é empurrada 1,5m para trás.\n> **Falha:** A criatura é empurrada 3m para trás e sofre 1d6 de dano persistente de fogo.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano persistente aumenta para 2d6.\n> **Nível 9:** O dano persistente aumenta para 3d6.",
+      "id": "e62ac177-a182-4410-a181-ef15ad6d53cb",
+      "kind": "elemental",
+      "cardId": "a7c1574d-e550-4e61-a95f-a2b79f04e1ee"
+    },
+    {
+      "title": "Estopim",
+      "element": "Ardoclama",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Fogo",
+      "body": "Quando um inimigo sofre um acerto crítico ou falha criticamente em um salvamento contra um talento de Ardoclama, ele também sofre 1 de dano persistente de fogo. Se a técnica já causa dano persistente de fogo, aumente esse dano em 1. Esse talento afeta apenas um inimigo por rodada.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano persistente e seu aumento se tornam 3.\n> **Nível 13:** Estopim também se aplica quando um inimigo falha em um salvamento contra um talento de Ardoclama",
+      "id": "9dec562a-c0b2-4ab6-bd43-1b7f7be13666",
+      "kind": "elemental",
+      "cardId": "53657f46-28c6-4826-b061-34800c506459"
+    },
+    {
+      "title": "Insistência",
+      "element": "Ardoclama",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Fogo",
+      "body": "Uma vez por rodada, quando você causa dano a um inimigo que já sofria dano persistente de fogo, pode impor a ele uma penalidade de –1 de circunstância na próxima jogada de ataque que fizer até o fim do próximo turno dele.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O alvo também sofre –1 de circunstância na CA até resolver sua próxima jogada de ataque ou até o fim do próximo turno dele, o que ocorrer primeiro.",
+      "id": "43f25727-00e5-4f43-bf40-6f80c0ce253d",
+      "kind": "elemental",
+      "cardId": "c7d5ccea-83fc-4d84-ac6d-c79e2f30ccc8"
+    },
+    {
+      "title": "Avidez",
+      "element": "Ardoclama",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Fogo",
+      "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** Ao invés de Step, você pode dar Stride em direção a um inimigo.",
+      "id": "27b7e9e9-e48e-4d61-85c6-1566b47c055d",
+      "kind": "elemental",
+      "cardId": "e5456992-0ab8-4c65-9ee7-74140099142b"
     }
   ],
   "elements": [
@@ -53,13 +97,13 @@
       "name": "Ardoclama",
       "icon": "♨",
       "color": "#f09a70",
-      "notes": "Calor, ambição e consumo."
+      "notes": "Ardoclama é o elemento da ambição e do consumo pelo fogo. Seus talentos representam uma retaliação consumidora das chamas, causando dano persistente de fogo e até reduzindo atributos inimigos.\n\n![Ardoclama](https://chupacu.x02.me/i/nWEXvB.png)\n\n## Condição Associada: Dano Persistente de Fogo\n\nA condição principal aplicada por Ardoclama é dano persistente de fogo. Um alvo que esteja sofrendo esse tipo de dano é comumente dito que está \"Queimando\". Sempre que uma habilidade mencionar \"queimando\", assuma que se trata de dano persistente de fogo.\n\n## Fagulha Inicial\n\n- Ao obter seu primeiro nível de Ardoclama, você obtém a ação *Base Kinesis*, mas pode utilizá-la apenas em lotes de chamas.\n-  Se você for um conjurador, e Ardoclama for seu elemento principal, toda magia conjurada por você recebe a trait de Fogo e tem seu tipo de dano substituído pelo mesmo."
     },
     {
       "name": "Gelatroz",
       "icon": "❄",
       "color": "#8cccff",
-      "notes": "Frio, permanência e estagnação."
+      "notes": "Gelatroz é o elemento da estagnação e do frio. Através dele, o conheci- mento se preserva, e a frieza toma conta dos luzídios. Ainda assim, aqueles que dominam o gelatroz passam a compreender que para o mundo poder avançar com o calor, primeiro deve-se preservar o passado. \n\n![Gelatroz](https://chupacu.x02.me/i/5XwjTa.png)"
     },
     {
       "name": "Ventabruma",
