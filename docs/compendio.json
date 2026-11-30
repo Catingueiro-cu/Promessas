@@ -34,7 +34,7 @@
       "color": "#deb97d"
     }
   ],
-  "revision": "c9e5e339-9907-46e8-be07-ee4f3e76f73f",
+  "revision": "3e76e0ef-0da7-4cb4-87a9-4cb7bdf6a516",
   "talents": [
     {
       "title": "Palma de Fogo",
@@ -85,11 +85,33 @@
       "element": "Ardoclama",
       "level": 1,
       "action": "Passiva",
-      "traits": "Fogo",
+      "traits": "",
       "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** Ao invés de Step, você pode dar Stride em direção a um inimigo.",
       "id": "27b7e9e9-e48e-4d61-85c6-1566b47c055d",
       "kind": "elemental",
-      "cardId": "e5456992-0ab8-4c65-9ee7-74140099142b"
+      "cardId": "7c9a9a32-1169-4fff-b83e-cc770bc513f5"
+    },
+    {
+      "title": "Devorar essência",
+      "element": "Ardoclama",
+      "level": 5,
+      "action": "Ação livre",
+      "traits": "Fogo, Flourish",
+      "body": "Você pode devorar uma criatura que esteja Agarrada por você. O alvo deve realizar um Save Básico de Fortitude, sofrendo 1d6 de dano de fogo e se tornando Drenado I em uma falha. O alvo se torna imune a essa habilidade se já foi alvo dela durante o combate.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** O dano aumenta para 2d6 e você recupera pontos de vida igual ao dano de fogo que o alvo sofreu.",
+      "id": "a97f5d08-2ce8-4c3a-b84f-22b86779684d",
+      "kind": "elemental",
+      "cardId": "83c7858c-662c-4055-a1fb-be0fa2f2721c"
+    },
+    {
+      "title": "Caminho da Consagração: chama de safira",
+      "element": "Ardoclama",
+      "level": 9,
+      "action": "",
+      "traits": "Especialização",
+      "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos",
+      "id": "7276c6bf-2655-43df-a3bd-92e4b284e569",
+      "kind": "elemental",
+      "cardId": "4a3508af-fca1-4677-8899-fd05db7dd7e8"
     }
   ],
   "elements": [
