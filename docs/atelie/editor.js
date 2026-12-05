@@ -70,6 +70,14 @@ async function loadMetalTemplate(asset) {
   return context.getImageData(0, 0, canvas.width, canvas.height);
 }
 
+function setMetalSource(selector, source) {
+  const image = card.querySelector(selector);
+  if (image.getAttribute('src') !== source) image.src = source;
+  if (selector === '.card-frame') {
+    card.querySelector('.frame-shell').style.borderImageSource = 'url("' + image.src + '")';
+  }
+}
+
 async function tintFrame(selector, asset, color, revision) {
   if (!metalTemplates.has(asset)) {
     metalTemplates.set(asset, loadMetalTemplate(asset).catch(error => {
@@ -93,7 +101,7 @@ async function tintFrame(selector, asset, color, revision) {
   canvas.width = pixels.width;
   canvas.height = pixels.height;
   canvas.getContext('2d').putImageData(pixels, 0, 0);
-  card.querySelector(selector).src = canvas.toDataURL();
+  setMetalSource(selector, canvas.toDataURL());
 }
 
 function renderFrame() {
@@ -112,9 +120,8 @@ function renderFrame() {
   frameReady = Promise.resolve();
   const customMetal = { Ardoclama: ['ardoclama', '#ff792e'], Lacerangue: ['lacerangue', '#f24242'], Umbranima: ['umbranima', '#514b79'], Trovassombro: ['trovassombro', '#c8b130'] }[select.value];
   for (const [selector, asset] of frameAssets) {
-    const image = card.querySelector(selector);
     const source = customMetal ? asset + '-' + customMetal[0] + '.webp' : asset + '.png';
-    if (image.getAttribute('src') !== source) image.src = source;
+    setMetalSource(selector, source);
   }
   card.querySelector('.frame-bridge').style.background = customMetal
     ? 'linear-gradient(#39251a, ' + customMetal[1] + ' 43%, #ffe3bf 51%, ' + customMetal[1] + ' 64%, #39251a)'
@@ -459,6 +466,7 @@ async function renderCardPng() {
       }
     }
     await Promise.all(images);
+    snapshot.querySelector('.frame-shell').style.borderImageSource = 'url("' + snapshot.querySelector('.card-frame').src + '")';
     Object.assign(snapshot.style, {margin: '0', top: bleed + 'px', boxShadow: 'none', width: width + 'px', height: height + 'px'});
     const markup = new XMLSerializer().serializeToString(snapshot);
     const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="' + exportHeight +

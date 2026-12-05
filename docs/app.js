@@ -85,17 +85,11 @@ function validData(data, current) {
 }
 
 function catalogError(talents) {
-  const limits = {1:5, 5:4, 9:2, 13:2, 17:2};
-  const counts = new Map();
+  const elementsWithPath = new Set();
   for (const talent of talents) {
-    if (talent.kind === 'general') continue;
-    const group = [talent.element, talent.level, talent.kind].join(':');
-    const count = (counts.get(group) ?? 0) + 1;
-    if (talent.kind === 'path' && count > 1) return talent.element + ' já tem um Path puro.';
-    if (talent.kind === 'elemental' && count > limits[talent.level]) {
-      return 'As vagas para técnicas elementais de ' + talent.element + ' no nível ' + talent.level + ' estão preenchidas.';
-    }
-    counts.set(group, count);
+    if (talent.kind !== 'path') continue;
+    if (elementsWithPath.has(talent.element)) return talent.element + ' já tem um Path puro.';
+    elementsWithPath.add(talent.element);
   }
   return null;
 }
