@@ -51,16 +51,67 @@ const fallback = document.querySelector('.seal-text');
 for (const name of Object.keys(themes)) select.add(new Option(name, name));
 select.value = 'Ardoclama';
 
-function renderTheme() {
-  const names = ['--ink', '--soft', '--paper', '--shade', '--detail'];
-  themes[select.value].forEach((value, index) => {
-    const color = index < 4
-      ? 'hsl(from ' + value + ' h calc(s * 1.25) l)'
-      : value;
-    card.style.setProperty(names[index], CSS.supports('color', color) ? color : value);
-  });
+const frameMode = document.getElementById('frame-color-mode');
+const frameColor = document.getElementById('frame-color');
+const frameAssets = [['.card-frame', 'moldura-ilustrada'], ['.badge-frame', 'losango-elemental']];
+const metalTemplates = new Map();
+let frameRevision = 0;
+let frameReady = Promise.resolve();
+
+async function loadMetalTemplate(asset) {
+  const image = new Image();
+  image.src = asset + '.png';
+  await image.decode();
+  const canvas = document.createElement('canvas');
+  canvas.width = image.naturalWidth;
+  canvas.height = image.naturalHeight;
+  const context = canvas.getContext('2d');
+  context.drawImage(image, 0, 0);
+  return context.getImageData(0, 0, canvas.width, canvas.height);
+}
+
+async function tintFrame(selector, asset, color, revision) {
+  if (!metalTemplates.has(asset)) {
+    metalTemplates.set(asset, loadMetalTemplate(asset).catch(error => {
+      metalTemplates.delete(asset);
+      throw error;
+    }));
+  }
+  const template = await metalTemplates.get(asset);
+  if (revision !== frameRevision) return;
+  const pixels = new ImageData(new Uint8ClampedArray(template.data), template.width, template.height);
+  const channels = color.slice(1).match(/../g).map(channel => parseInt(channel, 16));
+  const data = pixels.data;
+  for (let i = 0; i < data.length; i += 4) {
+    if (!data[i + 3]) continue;
+    const light = (0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2]) / 255;
+    for (let c = 0; c < 3; c++) {
+      data[i + c] = light < 0.5 ? channels[c] * 2 * light : channels[c] + (255 - channels[c]) * (2 * light - 1);
+    }
+  }
+  const canvas = document.createElement('canvas');
+  canvas.width = pixels.width;
+  canvas.height = pixels.height;
+  canvas.getContext('2d').putImageData(pixels, 0, 0);
+  card.querySelector(selector).src = canvas.toDataURL();
+}
+
+function renderFrame() {
+  const revision = ++frameRevision;
+  const custom = frameMode.value === 'custom';
+  document.getElementById('frame-color-picker').hidden = !custom;
+  if (custom) {
+    const color = frameColor.value;
+    card.style.setProperty('--metal-filter', 'none');
+    card.querySelector('.frame-bridge').style.background =
+      'linear-gradient(#282424, ' + color + ' 43%, #fff4df 51%, ' + color + ' 64%, #282424)';
+    frameReady = Promise.all(frameAssets.map(([selector, asset]) => tintFrame(selector, asset, color, revision)));
+    frameReady.catch(() => { if (revision === frameRevision) document.querySelector('.status').textContent = 'Falha ao carregar a moldura.'; });
+    return;
+  }
+  frameReady = Promise.resolve();
   const customMetal = { Ardoclama: ['ardoclama', '#ff792e'], Lacerangue: ['lacerangue', '#f24242'], Umbranima: ['umbranima', '#514b79'], Trovassombro: ['trovassombro', '#c8b130'] }[select.value];
-  for (const [selector, asset] of [['.card-frame', 'moldura-ilustrada'], ['.badge-frame', 'losango-elemental']]) {
+  for (const [selector, asset] of frameAssets) {
     const image = card.querySelector(selector);
     const source = customMetal ? asset + '-' + customMetal[0] + '.webp' : asset + '.png';
     if (image.getAttribute('src') !== source) image.src = source;
@@ -71,6 +122,19 @@ function renderTheme() {
   const hue = metalHues[select.value];
   card.style.setProperty('--metal-filter', customMetal || select.value === 'Técnica Geral' ? 'none' : hue === undefined ? 'grayscale(1)' :
     'grayscale(1) sepia(.4) hue-rotate(' + hue + 'deg) saturate(1.4375)');
+}
+frameMode.addEventListener('change', renderFrame);
+frameColor.addEventListener('change', renderFrame);
+
+function renderTheme() {
+  const names = ['--ink', '--soft', '--paper', '--shade', '--detail'];
+  themes[select.value].forEach((value, index) => {
+    const color = index < 4
+      ? 'hsl(from ' + value + ' h calc(s * 1.25) l)'
+      : value;
+    card.style.setProperty(names[index], CSS.supports('color', color) ? color : value);
+  });
+  renderFrame();
   const useInitial = !seal.hasAttribute('src');
   fallback.textContent = select.value === 'Técnica Geral' ? '◇' : select.value[0];
   fallback.hidden = !useInitial;
@@ -338,6 +402,7 @@ async function embedImage(source, destination) {
 }
 
 async function renderCardPng() {
+    await frameReady;
     const metadata = {
       version: 1,
       title: document.getElementById('name').value.trim(),
@@ -458,7 +523,7 @@ function applyDraft(draft) {
   restoringDraft = true;
   try {
     for (const field of draftFields) {
-      const value = draft.fields[field.id];
+      const value = draft.fields[field.id] ?? defaultFields[field.id];
       if (typeof value === 'string' && (!(field instanceof HTMLSelectElement) ||
         [...field.options].some(option => option.value === value))) field.value = value;
     }
