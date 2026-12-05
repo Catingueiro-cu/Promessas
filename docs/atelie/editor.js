@@ -126,8 +126,32 @@ function renderFrame() {
 frameMode.addEventListener('change', renderFrame);
 frameColor.addEventListener('change', renderFrame);
 
+function contrastingText(hex) {
+  const channels = hex.slice(1).match(/../g).map(pair => {
+    const value = parseInt(pair, 16) / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  });
+  const luminance = 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+for (const [part, textProperty] of [['detail', '--trait-text'], ['banner', null], ['surface', '--body-text']]) {
+  const mode = document.getElementById(part + '-color-mode');
+  const color = document.getElementById(part + '-color');
+  const picker = document.getElementById(part + '-color-picker');
+  function renderPartColor() {
+    const custom = mode.value === 'custom';
+    picker.hidden = !custom;
+    card.style.setProperty('--' + part + '-color', custom ? color.value : '');
+    if (textProperty) card.style.setProperty(textProperty, custom ? contrastingText(color.value) : '');
+  }
+  mode.addEventListener('change', renderPartColor);
+  color.addEventListener('input', renderPartColor);
+  renderPartColor();
+}
+
 function renderTheme() {
-  const names = ['--ink', '--soft', '--paper', '--shade', '--detail'];
+  const names = ['--theme-ink', '--theme-soft', '--paper', '--shade', '--detail'];
   themes[select.value].forEach((value, index) => {
     const color = index < 4
       ? 'hsl(from ' + value + ' h calc(s * 1.25) l)'
