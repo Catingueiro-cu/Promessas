@@ -619,7 +619,7 @@ function openStudio(mode) {
   const nonce = crypto.randomUUID();
   document.getElementById('studio-dialog-title').textContent = mode === 'send' ?
     'Enviar ao compêndio' : 'Importar do compêndio';
-  studioFrame.src = new URL('../estudio/', location.href).href + '?atelier=' + mode + '&embed=1#' + nonce;
+  studioFrame.src = new URL('../estudio/', location.href).href + '?atelier=' + mode + '&embed=1&v=talentos-2#' + nonce;
   studioDialog.showModal();
   transfer = {frame:studioFrame.contentWindow, nonce, mode};
   if (mode === 'send') {
