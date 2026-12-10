@@ -106,6 +106,10 @@ input[type=checkbox]{width:auto;margin-right:.4rem;accent-color:var(--gold)}
 .display-switch button{min-width:4.5rem;font-size:.9rem}
 .display-switch button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#2c302e}
 .card-thumbnail{display:block;width:min(100%,400px);max-height:600px;aspect-ratio:2/3;object-fit:contain;margin:0 auto .45rem}
+.transfer-filters{display:flex;flex-wrap:wrap;gap:0 1rem}
+.transfer-picker select,.transfer-picker input{width:100%}
+.transfer-picker select[size]{height:auto}
+.transfer-picker small{display:block;margin-bottom:.8rem}
 #atelier-transfer label{margin:.65rem 0;max-width:35rem}
 
 .atelier-embedded .top,.atelier-embedded .hero,.atelier-embedded footer,

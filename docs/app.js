@@ -827,20 +827,61 @@ byId('level').onchange = renderGrid;
 byId('close-dialog').onclick = () => dialog.close();
 dialog.addEventListener('cancel', event => { if (saving) event.preventDefault(); });
 
+function setupTransferPicker(panel, allowNew, initialId) {
+  const talents = [...data.talents].sort((a, b) => a.title.localeCompare(b.title, 'pt-BR'));
+  const picker = panel.querySelector('.transfer-picker');
+  picker.innerHTML =
+    '<label>Buscar talento<input type="search" placeholder="Nome do talento"></label>' +
+    '<div class="transfer-filters"><label>Elemento ou atributo<select class="transfer-group"><option value="">Todos</option></select></label>' +
+    '<label>Nível<select class="transfer-level"><option value="">Todos</option></select></label></div>' +
+    '<label>Talentos<select id="transfer-target" size="6"></select></label><small role="status"></small>';
+  const search = picker.querySelector('input');
+  const group = picker.querySelector('.transfer-group');
+  const level = picker.querySelector('.transfer-level');
+  const list = byId('transfer-target');
+  const confirm = byId('transfer-confirm');
+  for (const name of [...new Set(talents.map(t => t.element))].sort((a,b) => a.localeCompare(b,'pt-BR'))) {
+    group.add(new Option(name, name));
+  }
+  for (const value of [...new Set(talents.map(t => t.level))].sort((a,b) => a-b)) {
+    level.add(new Option(value, value));
+  }
+
+  function filter(selected) {
+    const query = normalize(search.value.trim());
+    const matches = talents.filter(t => (!group.value || t.element === group.value) &&
+      (!level.value || String(t.level) === level.value) && normalize(t.title).includes(query));
+    list.replaceChildren();
+    if (allowNew) list.add(new Option('＋ Criar novo talento', ''));
+    for (const t of matches) {
+      list.add(new Option(t.title + ' · ' + t.element + ' · Nível ' + t.level +
+        (t.editableCard ? ' · Editável' : ''), t.id));
+    }
+    list.selectedIndex = -1;
+    if (selected != null) list.value = selected;
+    confirm.disabled = list.selectedIndex < 0;
+    picker.querySelector('small').textContent = matches.length === 0 ? 'Nenhum talento encontrado.' :
+      matches.length + (matches.length === 1 ? ' talento encontrado.' : ' talentos encontrados.');
+  }
+
+  for (const control of [group, level, search]) {
+    control.addEventListener(control === search ? 'input' : 'change', () => filter(list.selectedIndex < 0 ? null : list.value));
+  }
+  list.onchange = () => { confirm.disabled = list.selectedIndex < 0; };
+  filter(talents.some(t => t.id === initialId) ? initialId : allowNew ? '' : null);
+}
+
 function startAtelierBridge() {
   if (!atelierBridge || !data.editor) return;
   const panel = byId('atelier-transfer');
   panel.hidden = false;
-  const options = () => [...data.talents].sort((a,b) => a.title.localeCompare(b.title,'pt-BR')).map(t =>
-    '<option value="' + escape(t.id) + '">' + escape(t.title + ' · ' + t.element + ' · Nível ' + t.level) +
-    (t.editableCard ? ' · Editável' : '') + '</option>').join('');
   const validMessage = event => event.origin === atelierOrigin && event.source === atelierBridge &&
     event.data?.nonce === transferNonce;
   if (atelierMode === 'pick') {
     panel.innerHTML = '<h2>Importar para o Ateliê</h2><p>Escolha um talento para carregar no Ateliê.</p>' +
-      '<label>Talento<select id="transfer-target"><option value="">Selecione</option>' + options() +
-      '</select></label><button type="button" id="transfer-confirm" class="primary">Importar no Ateliê</button>' +
+      '<div class="transfer-picker"></div><button type="button" id="transfer-confirm" class="primary">Importar no Ateliê</button>' +
       '<p id="transfer-status" role="status"></p>';
+    setupTransferPicker(panel, false);
     const confirm = byId('transfer-confirm');
     const status = byId('transfer-status');
     confirm.onclick = async () => {
@@ -878,9 +919,8 @@ function startAtelierBridge() {
       const metadata = readCardPng(new Uint8Array(await png.arrayBuffer()));
       if (!metadata) throw new Error('A carta não contém os campos do talento.');
       panel.innerHTML = '<h2>Receber carta do Ateliê</h2><p>' + escape(metadata.title || 'Carta sem título') +
-        '</p><label>Destino<select id="transfer-target"><option value="">Novo talento</option>' +
-        options() + '</select></label><button type="button" id="transfer-confirm" class="primary">Revisar e publicar</button>';
-      if (data.talents.some(t => t.id === target)) byId('transfer-target').value = target;
+        '</p><div class="transfer-picker"></div><button type="button" id="transfer-confirm" class="primary">Revisar e publicar</button>';
+      setupTransferPicker(panel, true, target);
       byId('transfer-confirm').onclick = () => {
         const existing = data.talents.find(t => t.id === byId('transfer-target').value);
         const general = existing ? existing.kind === 'general' : metadata.element === 'Técnica Geral' || /^técnica geral$/i.test(metadata.category ?? '');
