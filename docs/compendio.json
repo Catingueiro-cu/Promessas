@@ -1,7 +1,7 @@
 {
-  "rules": "Aspectos de Niru é uma progressão paralela à classe de Pathfinder 2e. Todos os personagens recebem as mesmas escolhas de avanço e podem investi-las em técnicas elementais, Técnicas Gerais ou numa combinação das duas.\n\n### Criação do personagem\n\n| Como você começa | O que recebe no 1º nível |\n| --- | --- |\n| Uma afinidade | Base Kinesis do elemento principal e uma técnica elemental de 1º nível. |\n| Duas afinidades | Base Kinesis e uma técnica de 1º nível do elemento principal, mais Base Kinesis do secundário. |\n| Sem afinidade | Uma Técnica Geral de 1º nível. A proposta em teste concede também uma perícia treinada à escolha. |\n\n**Base Kinesis** permite manipular o material do próprio elemento. Se você começou com duas afinidades, pode investir a escolha do 3º nível na primeira técnica da afinidade secundária. Se começou com uma só, pode usar essa escolha para abrir a segunda afinidade e obter sua Base Kinesis e uma técnica de 1º nível.\n\n### Progressão e patamares\n\n| Níveis do personagem | Escolhas de avanço |\n| --- | --- |\n| 1, 5, 9, 13 e 17 | Uma escolha de avanço em cada marco e acesso a um novo patamar na afinidade principal. |\n| 3, 7, 11 e 15 | Uma escolha de avanço em cada nível para ampliar o repertório dentro dos patamares acessíveis. No 3º nível também é possível abrir a afinidade secundária ou aprender sua primeira técnica. |\n\nA **afinidade secundária** fica um patamar atrás da principal. Quando a principal tem acesso a técnicas de 9º nível, a secundária tem acesso às de 5º.\n\nO **nível do personagem** é a referência para a CD elemental compartilhada. O **patamar de domínio** define quais técnicas você pode aprender e quando entram as melhorias indicadas no texto de cada técnica.\n\nA fórmula completa da CD e do bônus de ataque elemental está em aberto.\n\n### Distribuição do catálogo elemental\n\n| Nível mínimo | Técnicas por elemento |\n| --- | --- |\n| 1 | 5 |\n| 5 | 4 |\n| 9 | 3, incluindo um Path puro |\n| 13 | 2 |\n| 17 | 2 |\n\nA distribuição prevê 16 técnicas por elemento e 128 no catálogo elemental completo.",
+  "rules": "Os Aspectos de Niru representam uma progressão paralela à classe de Pathfinder 2e. Todos os personagens recebem as mesmas escolhas de avanço e podem investi-las em técnicas elementais, Técnicas Gerais ou numa combinação das duas.\n\n### Criação do personagem\n\n| Como você começa | O que recebe no 1º nível |\n| --- | --- |\n| Uma afinidade | Base Kinesis do elemento principal e uma técnica elemental de 1º nível. |\n| Duas afinidades | Base Kinesis e uma técnica de 1º nível do elemento principal, mais Base Kinesis do secundário. |\n| Sem afinidade | Uma Técnica Geral de 1º nível e também uma perícia treinada à escolha. |\n\n**Base Kinesis** permite manipular o material do próprio elemento. Se você começou com duas afinidades, pode investir a escolha do 3º nível na primeira técnica da afinidade secundária. Se começou com uma só, pode usar essa escolha para abrir a segunda afinidade e obter sua Base Kinesis e uma técnica de 1º nível.\n\n### Progressão e patamares\n\n| Níveis do personagem | Escolhas de avanço |\n| --- | --- |\n| 1, 5, 9, 13 e 17 | Uma escolha de avanço em cada marco e acesso a um novo patamar na afinidade principal. |\n| 3, 7, 11 e 15 | Uma escolha de avanço em cada nível para ampliar o repertório dentro dos patamares acessíveis. No 3º nível também é possível abrir a afinidade secundária ou aprender sua primeira técnica. |\n\nA **afinidade secundária** fica um patamar atrás da principal. Quando a principal tem acesso a técnicas de 9º nível, a secundária tem acesso às de 5º.\n\nO **nível do personagem** é a referência para a CD elemental compartilhada. O **patamar de domínio** define quais técnicas você pode aprender e quando entram as melhorias indicadas no texto de cada técnica.\n\n**Bônus de Ataque Elemental** = 10 + Nível de Personagem\n**CD de Ataque Elemental** = 10 + Nível de Personagem",
   "general": "As Técnicas Gerais usam as **mesmas escolhas de avanço** que as técnicas elementais. Personagens sem afinidade podem investir toda a progressão nelas. Personagens com afinidade podem combinar as duas opções.\n\nO atributo é um **pré-requisito de aprendizado**. **+2** é o ponto de partida em teste para as técnicas iniciais. Quando a técnica modifica uma ação existente, ela pode aproveitar a rolagem dessa ação.\n\nA proposta prevê **uma técnica inicial de 1º nível por atributo** e opções de **9º nível** com peso semelhante ao de um Path puro. O catálogo avançado está em aberto.\n\n### Exemplos de efeitos iniciais\n\n| Atributo | Exemplo |\n| --- | --- |\n| Força | Ampliar a distância de um Empurrão bem-sucedido. |\n| Destreza | Dar um arranque e cruzar uma abertura rapidamente. |\n| Constituição | Manter o fôlego sob esforço prolongado. |\n| Inteligência | Identificar uma fraqueza e indicar a brecha a um aliado. |\n| Sabedoria | Antecipar uma ameaça e ajudar alguém a se reposicionar. |\n| Carisma | Ajudar um aliado abalado a recuperar a compostura. |",
-  "paths": "### Paths puros\n\nUm Path puro aprofunda a **afinidade principal** e é uma escolha do catálogo elemental a partir do **9º nível**. Cada elemento tem uma vaga para Path puro entre suas três técnicas de 9º nível. **Azure Flames**, de Ardoclama, é o exemplo de referência.\n\n### Paths híbridos\n\nUm Path híbrido combina afinidades e é conquistado como **recompensa de campanha**. Para recebê-lo, o personagem precisa conhecer **ao menos uma técnica de cada elemento exigido**. A Base Kinesis dá acesso à manipulação do elemento. A primeira técnica cumpre o requisito de domínio.\n\n### Juramentos\n\nUm Juramento é uma **miniclasse narrativa com árvore fixa**. O vínculo se constrói em jogo e avança em três marcos.\n\n| Marco | Talentos concedidos |\n| --- | --- |\n| Primeiro | 3 |\n| Segundo | 2 |\n| Último | 1 |\n\nCada Juramento tem **até duas habilidades ativas** entre seus seis talentos. Os marcos narrativos de cada Juramento ainda estão em aberto.",
+  "paths": "### Especializações híbridass\n\nUma Especialização híbrida combina afinidades e é conquistada como **recompensa de campanha**. Para recebê-la, o personagem precisa conhecer **ao menos uma técnica de cada elemento exigido**. A Base Kinesis dá acesso à manipulação do elemento. A primeira técnica cumpre o requisito de domínio.\n\n### Juramentos\n\nUm Juramento é uma **miniclasse narrativa com árvore fixa**. O vínculo se constrói em jogo e avança em três marcos.\n\n| Marco | Talentos concedidos |\n| --- | --- |\n| Primeiro | 3 |\n| Segundo | 2 |\n| Último | 1 |\n",
   "attributes": [
     {
       "name": "Força",
@@ -34,84 +34,381 @@
       "color": "#deb97d"
     }
   ],
-  "revision": "3e76e0ef-0da7-4cb4-87a9-4cb7bdf6a516",
+  "revision": "a5a3d721-c462-4a7a-beff-5d932029b6c8",
   "talents": [
     {
       "title": "Palma de Fogo",
       "element": "Ardoclama",
       "level": 1,
       "action": "1 ação",
-      "traits": "Fogo, Manipulate",
+      "traits": "Ardoclama,Fogo, Manipulate",
       "body": "Você estende sua palma e manifesta um cone de fogo de 3 metros. Criaturas na área sofrem 1d6 de dano de fogo com um Save Básico de Reflexos.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano aumenta para 2d6.\n> **Nível 9:** O dano aumenta para 3d6.",
       "id": "8c9ba21c-8121-465d-9ed9-64bb43c691a9",
       "kind": "elemental",
-      "cardId": "5188925a-1fbe-45e5-8ae9-f0085ce8ee4f"
+      "cardId": "e941208d-fea8-4168-be2e-c4d5c730d741"
     },
     {
       "title": "Repulsão flamejante",
       "element": "Ardoclama",
       "level": 1,
       "action": "2 ações",
-      "traits": "Fogo",
+      "traits": "Ardoclama, Fogo, Manipulate",
       "body": "Você emana uma onda de fogo que empurra inimigos adjacentes a você para longe. Criaturas na área devem realizar um Save de Fortitude.\n\n> **Sucesso:** A criatura é empurrada 1,5m para trás.\n> **Falha:** A criatura é empurrada 3m para trás e sofre 1d6 de dano persistente de fogo.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano persistente aumenta para 2d6.\n> **Nível 9:** O dano persistente aumenta para 3d6.",
       "id": "e62ac177-a182-4410-a181-ef15ad6d53cb",
       "kind": "elemental",
-      "cardId": "a7c1574d-e550-4e61-a95f-a2b79f04e1ee"
+      "cardId": "1413e6b8-e346-428e-a83b-6f2ca4caaa25"
     },
     {
       "title": "Estopim",
       "element": "Ardoclama",
       "level": 1,
       "action": "Passiva",
-      "traits": "Fogo",
+      "traits": "Ardoclama, Fogo",
       "body": "Quando um inimigo sofre um acerto crítico ou falha criticamente em um salvamento contra um talento de Ardoclama, ele também sofre 1 de dano persistente de fogo. Se a técnica já causa dano persistente de fogo, aumente esse dano em 1. Esse talento afeta apenas um inimigo por rodada.\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O dano persistente e seu aumento se tornam 3.\n> **Nível 13:** Estopim também se aplica quando um inimigo falha em um salvamento contra um talento de Ardoclama",
       "id": "9dec562a-c0b2-4ab6-bd43-1b7f7be13666",
       "kind": "elemental",
-      "cardId": "53657f46-28c6-4826-b061-34800c506459"
+      "cardId": "8ee867cd-673c-415b-86f4-63a8fcdafdc2"
     },
     {
       "title": "Insistência",
       "element": "Ardoclama",
       "level": 1,
       "action": "Passiva",
-      "traits": "Fogo",
+      "traits": "Ardoclama,Fogo",
       "body": "Uma vez por rodada, quando você causa dano a um inimigo que já sofria dano persistente de fogo, pode impor a ele uma penalidade de –1 de circunstância na próxima jogada de ataque que fizer até o fim do próximo turno dele.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 5:** O alvo também sofre –1 de circunstância na CA até resolver sua próxima jogada de ataque ou até o fim do próximo turno dele, o que ocorrer primeiro.",
       "id": "43f25727-00e5-4f43-bf40-6f80c0ce253d",
       "kind": "elemental",
-      "cardId": "c7d5ccea-83fc-4d84-ac6d-c79e2f30ccc8"
+      "cardId": "ecd717f5-5df9-42c2-9251-57e8cdc6c2fb"
     },
     {
       "title": "Avidez",
       "element": "Ardoclama",
       "level": 1,
       "action": "Passiva",
-      "traits": "",
-      "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** Ao invés de Step, você pode dar Stride em direção a um inimigo.",
+      "traits": "Ardoclama",
+      "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica não-passiva de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** Ao invés de Step, você pode dar Stride em direção a um inimigo.",
       "id": "27b7e9e9-e48e-4d61-85c6-1566b47c055d",
       "kind": "elemental",
-      "cardId": "7c9a9a32-1169-4fff-b83e-cc770bc513f5"
+      "cardId": "0810c817-2b33-447c-823d-af2c6ec43361"
     },
     {
       "title": "Devorar essência",
       "element": "Ardoclama",
       "level": 5,
       "action": "Ação livre",
-      "traits": "Fogo, Flourish",
-      "body": "Você pode devorar uma criatura que esteja Agarrada por você. O alvo deve realizar um Save Básico de Fortitude, sofrendo 1d6 de dano de fogo e se tornando Drenado I em uma falha. O alvo se torna imune a essa habilidade se já foi alvo dela durante o combate.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** O dano aumenta para 2d6 e você recupera pontos de vida igual ao dano de fogo que o alvo sofreu.",
+      "traits": "Ardoclama, Fogo",
+      "body": "Você pode devorar uma criatura que esteja Agarrada por você. O alvo deve realizar um Save Básico de Fortitude, sofrendo 1d6 de dano de fogo e se tornando Drenado I em uma falha. Uma criatura que foi alvo se torna imune à Devorar Essência por 1 dia.\n\n──────────────────────────────\n**Melhorias:**\n> **Nível 9:** O dano aumenta para 2d6 e você recupera pontos de vida igual ao dano de fogo que o alvo sofreu.",
       "id": "a97f5d08-2ce8-4c3a-b84f-22b86779684d",
       "kind": "elemental",
-      "cardId": "83c7858c-662c-4055-a1fb-be0fa2f2721c"
+      "cardId": "72eecda2-366d-48f9-9e43-66bc1cb7d5d3"
     },
     {
-      "title": "Caminho da Consagração: chama de safira",
+      "title": "Especialização: Chamas de safira",
       "element": "Ardoclama",
       "level": 9,
       "action": "",
-      "traits": "Especialização",
-      "body": "Uma vez por rodada, depois de causar dano a um inimigo com uma técnica de Ardoclama, você pode dar Step como ação livre. Ao fazer isso, seu movimento deve obrigatoriamente terminar você mais perto de um dos inimigos atingidos",
+      "traits": "Ardoclama,Especialização",
+      "body": "> As suas chamas se tornam especialmente quentes, adquirindo uma coloração de azul safira.\n Todo dano de fogo que você causa tem seu dado diminuido em um passo (mínimo d4). Em contrapartida, todo dado de dano persistente de fogo aumenta em um passo (máx d12).\n\nAdicionalmente, quando você causa dano de fogo a uma criatura resistente a dano de fogo, você pode escolher causar dano de espírito.",
       "id": "7276c6bf-2655-43df-a3bd-92e4b284e569",
       "kind": "elemental",
-      "cardId": "4a3508af-fca1-4677-8899-fd05db7dd7e8"
+      "cardId": "e8055ed8-2981-483f-988a-ea69481a9c55"
+    },
+    {
+      "title": "Poder interior",
+      "element": "Ardoclama",
+      "level": 5,
+      "action": "1 ação",
+      "traits": "Ardoclama,Fogo",
+      "body": "Você ateia fogo em si próprio, sofrendo dano persistente de fogo igual ao seu nível. Esse dano ignora resistências. As chamas queimam até seus pontos de vida serem reduzidos a 0. \n\nEnquanto você está sob dano persistente de fogo, você causa seu nível como dano de fogo adicional em quaisquer rolagem de dano que causar e seu deslocamento aumenta em 1,5m. \n\nVocê se torna capaz de encerrar qualquer dano persistente de fogo em você como uma ação livre.",
+      "id": "e8922df3-aaf6-4634-9345-43c3d3bbc0a2",
+      "kind": "elemental",
+      "cardId": "fe802690-c0f6-4fd6-aad2-da1605a18162"
+    },
+    {
+      "title": "Intoxicação por Carbono",
+      "element": "Ardoclama",
+      "level": 5,
+      "action": "Passiva",
+      "traits": "Ardoclama",
+      "body": "Criaturas que estão sofrendo dano persistente de fogo ficam Enfeebled I pela duração do dano persistente, porém a CD base de remoção do dano persistente é reduzida para 10.",
+      "id": "ff40cfa1-d845-4d34-9826-706025105834",
+      "kind": "elemental",
+      "cardId": "c776bacc-050b-4dac-940f-8d14efc0ce6d"
+    },
+    {
+      "title": "Chama Imortal",
+      "element": "Ardoclama",
+      "level": 9,
+      "action": "Passiva",
+      "traits": "Ardoclama",
+      "body": "As suas chamas se tornam intensas o suficiente a ponto de poderem queimar até debaixo d'água. Quaisquer habilidades ou magias suas que causem dano de fogo ou que tenham o traço de \"Fogo\" ou \"Ardoclama\" podem ser utilizadas debaixo d'água.",
+      "id": "a9b9c930-95fc-4dcd-9e50-3bb1370073c6",
+      "kind": "elemental",
+      "cardId": "5a6adb19-1ff6-4be7-bb57-c572be8ff147"
+    },
+    {
+      "title": "Inferno de evankhell",
+      "element": "Ardoclama",
+      "level": 13,
+      "action": "2 ações",
+      "traits": "Ardoclama,Fogo",
+      "body": "Uma enorme esfera de chamas se manifesta sobre sua cabeça no espaço em que você está. A esfera pode ser sustentada até 1 minuto. Ao utilizar essa habilidade e toda vez que sustentá-la, a esfera emite um pulso de chamas em uma emanação de 6m centrada nela. Toda criatura na área deve realizar um Teste de Resistência de Reflexos. Quando conjurada, essa habilidade não pode ser utilizada novamente até suas próximas preparações diárias.\n\n> **Sucesso crítico:** A criatura não é afetada\n> **Sucesso:** A criatura sofre apenas metade do dano\n> **Falha:**  A criatura sofre 8d6 de dano de fogo\n> **Falha crítica:** A criatura sofre 10d6 de dano de fogo mais 2d6 de dano de fogo persistente.\n\n",
+      "id": "c6e049a4-1705-4b0c-8d33-fa330b5a8a4c",
+      "kind": "elemental",
+      "cardId": "fe7409f7-6a7b-4e90-9451-7ea93ce0a2da"
+    },
+    {
+      "title": "Inércia",
+      "element": "Gelatroz",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Frio, Gelatroz",
+      "body": "Se você terminar seu turno sem ter saído do quadrado em que o começou, recebe +1 de circunstância na CA contra o primeiro ataque corpo a corpo feito contra você antes do início do seu próximo turno.\n\n──────────────────────────────\n\nMelhorias:\n\n> **Nível 5:** O bônus de circunstância se torna +2",
+      "id": "4984c0c2-eca8-4260-bf1d-86ab31c2feef",
+      "kind": "elemental",
+      "cardId": "e7d34e22-c2f6-41e9-a8e9-8accbfd25ebe"
+    },
+    {
+      "title": "Reação em cadeia",
+      "element": "Ardoclama",
+      "level": 5,
+      "action": "Passiva",
+      "traits": "Ardoclama, Fogo",
+      "body": "Quando um inimigo que sofre dano persistente de fogo cai a 0 PV a até 9m de você, escolha outro inimigo a até 3m dele. O segundo sofre 4 de dano persistente de fogo. Se o segundo inimigo morrer sob dano persistente de fogo, escolha um terceiro inimigo em até 3m, este sofre 2 de dano persistente de fogo.\n\n──────────────────────────────\n\nMelhorias:\n> ***Nìvel 13:*** Os danos persistentes aumentam para 8 e 4 respectivamente. E o alcance máximo para a transferência se torna 4,5m.",
+      "id": "8e600cca-f758-46da-b15f-cb074e30d2cf",
+      "kind": "elemental",
+      "cardId": "431ad684-03df-4b88-974a-c2d959288949"
+    },
+    {
+      "title": "Política de Terra Arrasada",
+      "element": "Ardoclama",
+      "level": 13,
+      "action": "Passiva",
+      "traits": "Ardoclama,Fogo",
+      "body": "Uma vez por rodada, quando você utiliza uma habilidade de Ardoclama que afete uma **área**, você pode transformar a área em Hazardous Terrain até o início de seu próximo turno. Uma criatura que utilize uma ação de movimento em cima de um Hazardous Terrain sofre 10 de dano de fogo. Deslocamento de voo ignora esse efeito.\n\n\n\n",
+      "id": "cca468be-f611-4105-8d3b-bc1ce4d57e7e",
+      "kind": "elemental",
+      "cardId": "b8b9e90f-1260-4a4f-8022-f32bd76e96d1"
+    },
+    {
+      "title": "Abrace a Fornalha",
+      "element": "Ardoclama",
+      "level": 9,
+      "action": "",
+      "traits": "Ardoclama,Fogo, Manipulate",
+      "body": "Você realiza um série de gestos, lentamente formando um arco e flecha de pura chama em suas mãos. Dependendo da quantidade de ações utilizadas, essa habilidade funciona de forma diferente.\n\n**[◆]:** O projétil disparado afeta uma única criatura. Realize uma rolagem de Ataque de Elemento. Em um acerto, você causa 4d6 de dano de fogo.\n**[◆◆]:** O projétil afeta uma emanação de 4,5m, causando 5d6 de dano de fogo com um Save Básico de Reflexos.\n**[◆◆◆]:** O projétil afeta uma emanação de 6m, e causa 10d6 de dano de fogo com o mesmo Save.\n**[2 Turnos]:** Se você gastar 3 ações no seu turno para carregá-lo, e mais 3 ações no seu próximo turno para dispará-lo, o projétil causa 14d6 de dano de fogo em uma emanação de 12m. Adicionalmente, toda criatura na área sofre 2d6 de dano persistente de fogo e a área vira terreno difícil até o final do combate.",
+      "id": "2efc589c-d31b-4803-9ba2-89629db4bdae",
+      "kind": "elemental",
+      "cardId": "fbd7fdba-c59c-4f37-b7b8-2a7259b92ac8"
+    },
+    {
+      "title": "Frutos da ambição",
+      "element": "Ardoclama",
+      "level": 17,
+      "action": "Ação livre",
+      "traits": "Ardoclama,Fogo, Flourish",
+      "body": "Uma vez por rodada, quando você causa dano com uma técnica de Ardoclama a um inimigo que já sofria dano persistente de fogo, pode consumir a queimadura dele após resolver a técnica. Encerre aquele dano persistente e cause ao inimigo 3d6 de dano de fogo adicional, mais o dano persistente que ele sofreria.",
+      "id": "b47cbdb7-50d5-4b89-8d3b-844ec0088567",
+      "kind": "elemental",
+      "cardId": "eb785e0f-02b5-46f3-a5b9-b16e2626d3ae"
+    },
+    {
+      "title": "Meteoro",
+      "element": "Ardoclama",
+      "level": 17,
+      "action": "Ação livre",
+      "traits": "Ardoclama, Fogo, Concentrate, Manipulate",
+      "body": "Escolha um ponto no chão que você possa ver a até 36 m. Um meteoro incandescente surge acima dele, e sua sombra anuncia a área de impacto. No início do seu próximo turno, o meteoro cai.\n\nTodas as criaturas em um raio de 9 m do ponto de impacto sofrem 12d6 de dano de fogo e 6d6 de dano contundente, com um único salvamento básico de Reflexos. O chão na área vira Terreno Difícil e Hazardous Terrain até o fim do combate, causando 10 de dano de fogo em toda criatura que utilizar uma ação com o traço de Movimento na área.",
+      "id": "561f55f6-19f0-426f-9681-339bebc7369a",
+      "kind": "elemental",
+      "cardId": "71bdca49-3a3d-41ee-a7d6-f374a7d10ffa"
+    },
+    {
+      "title": "Lâminas do Guardião",
+      "element": "Gelatroz",
+      "level": 1,
+      "action": "2 ações",
+      "traits": "Gelatroz, Frio, Manipulate",
+      "body": "Você manifesta lâminas de gelo que giram rapidamente ao seu redor até o início do seu próximo turno. Toda vez que uma criatura encerrar o seu turno a 1,5m de você, ela sofre 1d6 de dano de frio.\n\n──────────────────────────────\n\nMelhorias:\n\n> **Nível 5:** O dano se torna 2d6\n> **Nível 9:** O dano se torna 3d6",
+      "id": "97620ee5-f802-431e-969d-ca81081b6c14",
+      "kind": "elemental",
+      "cardId": "3dc71e55-e588-44ae-a4b6-95d907e25e1b"
+    },
+    {
+      "title": "Terreno Escorregadio",
+      "element": "Gelatroz",
+      "level": 1,
+      "action": "2 ações",
+      "traits": "Gelatroz, Frio, Manipulate",
+      "body": "Você congela o terreno sob seus pés em uma emanação de 4,5m, a área se torna terreno difícil por 1 minuto.\n\n──────────────────────────────\n\nMelhorias:\n\n> **Nível 9:** A área se torna 6m.",
+      "id": "04c5e0cf-2212-48d6-a0a4-4a97328295e5",
+      "kind": "elemental",
+      "cardId": "c4177b56-c2a9-4e0a-a76a-8b098873514f"
+    },
+    {
+      "title": "Letargia",
+      "element": "Gelatroz",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Gelatroz",
+      "body": "Quando você causa dano de frio a uma criatura que está sobre terreno difícil causado por gelo ou neve, ela fica Clumsy 1 até o final do próximo turno dela.\n",
+      "id": "e72358f5-e36d-40a1-8677-434853497edd",
+      "kind": "elemental",
+      "cardId": "98c03476-d846-46dd-bbc6-c425c3c80f47"
+    },
+    {
+      "title": "Patinador",
+      "element": "Gelatroz",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Gelatroz",
+      "body": "Você se torna imune a terreno difícil causado por gelo ou neve. \n──────────────────────────────\n\nMelhorias:\n\n> **Nível 5:** Adicionalmente, seu grau de sucesso é um nível superior contra habilidades que te apliquem a condição de Prone enquanto você estiver sobre gelo ou neve.",
+      "id": "fcd847de-4761-4703-aea8-5189f39250ff",
+      "kind": "elemental",
+      "cardId": "167b6a11-c9df-45ea-a007-867f957b5844"
+    },
+    {
+      "title": "Reflexos Lentos",
+      "element": "Gelatroz",
+      "level": 5,
+      "action": "Passiva",
+      "traits": "Gelatroz",
+      "body": "Uma vez por rodada, quando você causa dano a um inimigo que já estava Clumsy, ele perde a capacidade de usar reações disparadas pelo movimento de outras criaturas até o início do próximo turno dele.\n",
+      "id": "17ddf993-e210-44e8-b244-bfd9bafc0993",
+      "kind": "elemental",
+      "cardId": "836e341b-7f13-4848-bd14-affe7fe5efed"
+    },
+    {
+      "title": "Toque da dama de gelo",
+      "element": "Gelatroz",
+      "level": 5,
+      "action": "2 ações",
+      "traits": "Gelatroz",
+      "body": "Aponte para uma criatura a até 9m. Ela faz um salvamento de Fortitude. Em uma falha, fica Clumsy 1 e perde 3m de Deslocamento até o fim do próximo turno dela. Em uma falha crítica, fica Clumsy 2 e Imobilizada pela mesma duração, mas pode usar a ação de Escapar contra a CD da técnica para encerrar a imobilização antes.\n",
+      "id": "bea42418-0d91-4752-acdf-2ba159dbd991",
+      "kind": "elemental",
+      "cardId": "d926c52e-1b70-42fd-a485-d94e8c0ec469"
+    },
+    {
+      "title": "Lastro gélido",
+      "element": "Gelatroz",
+      "level": 5,
+      "action": "Passiva",
+      "traits": "Gelatroz",
+      "body": "Quando você ou um aliado a até 9m de você é alvo de uma habilidade que o mova à força, você pode reduzir esse deslocamento em 1,5 m, até o mínimo de 0.\n\n──────────────────────────────\n\nMelhorias:\n> **Nìvel 9:** Reduza o deslocamento em até 3m ao invés de 1,5m.\n> **Nível 13:** Você faz o alvo ignorar completamente o movimento forçado.",
+      "id": "b9eaf083-d2cc-4a35-8e96-bf29ab0a3e8c",
+      "kind": "elemental",
+      "cardId": "36219c10-f4a5-46da-a42f-df709eee826f"
+    },
+    {
+      "title": "Muralha de gelo",
+      "element": "Gelatroz",
+      "level": 5,
+      "action": "2 ações",
+      "traits": "Gelatroz",
+      "body": "Erga uma parede de gelo de 3 quadrados consecutivos de 1,5m, formando uma linha ou um ângulo, a até 9 m. A parede tem 3 m de altura e dura até o início do seu próximo turno. Ela bloqueia a passagem e a visão através dela. Cada quadrado de 1,5m tem CA 15 e 15 PV e pode ser destruído separadamente.\n\n──────────────────────────────\n\nMelhorias:\n> **Nìvel 9:** A parede dura 1 minuto. Cada quadrado tem 30 de PV ao invés de 15 e você pode criar até 6 quadrados.\n> **Nível 13:** Você pode criar 9 quadrados, e cada quadrado agora tem 45 de PV.",
+      "id": "09fbd8a6-943b-4700-9467-f6919bd04b47",
+      "kind": "elemental",
+      "cardId": "0035f6b6-b18b-472b-af75-ec98ef2a18ad"
+    },
+    {
+      "title": "Torpor metabólico",
+      "element": "Gelatroz",
+      "level": 9,
+      "action": "Ação livre",
+      "traits": "Gelatroz",
+      "body": "Quando você estiver prestes a sofrer dano persistente, pode encerrar uma instância desse dano antes de sofrê-lo. Se fizer isso, fica Clumsy 2 até o início do seu próximo turno.\n\n──────────────────────────────\n\nMelhorias:\n> **Nível 13:** Você fica Clumsy 1 ao invés de Clumsy 2.",
+      "id": "ddb428c7-6cd0-4c4c-a106-0170e9732777",
+      "kind": "elemental",
+      "cardId": "e8948fa4-2283-485f-9584-a63835447b5d"
+    },
+    {
+      "title": "Especialização: Cristalização",
+      "element": "Gelatroz",
+      "level": 9,
+      "action": "Passiva",
+      "traits": "Gelatroz, Frio",
+      "body": "> Seu gelo adquire um brilho rubro. Ao se fechar sobre um inimigo, ele se cristaliza e estoura em estilhaços\nSempre que uma técnica de Gelatroz sua deixaria um inimigo Clumsy, substitua essa condição por uma detonação de cristais vermelhos. O inimigo sofre 3d6 de dano de frio se a técnica aplicaria Clumsy 1, ou 4d6 de dano de frio se aplicaria Clumsy 2 ou maior. Os demais efeitos da técnica se resolvem normalmente.\n",
+      "id": "6c13db19-04ac-4e31-95f0-087c5e99b665",
+      "kind": "elemental",
+      "cardId": "b4f7bca0-e67d-4868-b1b8-0e259eaa9c1d"
+    },
+    {
+      "title": "Espada de zeroth",
+      "element": "Gelatroz",
+      "level": 9,
+      "action": "2 ações",
+      "traits": "Gelatroz",
+      "body": "Você conjura uma enorme espada de gelo e realiza uma rolagem de Ataque de Elemento contra toda criatura em uma linha de 1,5m de largura e 9m de comprimento. Em um acerto, você causa 5d6 de dano de frio.\n\n──────────────────────────────\n\nMelhorias:\n> **Nível 13:** Você causa 7d6 de dano de frio.\n> **Nível 17:** Você causa 8d6 de dano de frio.",
+      "id": "e414748f-b2ec-4d77-ae54-007f0d06d87a",
+      "kind": "elemental",
+      "cardId": "59c203e0-74e5-44ad-afa7-bd0bb786d097"
+    },
+    {
+      "title": "Coração de Gelo",
+      "element": "Gelatroz",
+      "level": 13,
+      "action": "Passiva",
+      "traits": "Gelatroz, Frio",
+      "body": "Você recebe +2 de circunstância em salvamentos contra efeitos hostis com os traços Emoção ou Medo, ou que possam deixá-lo Amedrontado. Você recebe o mesmo bônus na sua CD de Vontade contra testes para aplicar esses efeitos.\n\nUma vez por rodada, quando você obtém um sucesso crítico em um desses salvamentos, ou quando uma criatura obtém uma falha crítica em um desses testes contra sua CD de Vontade, você pode retaliar. Se a criatura que originou o efeito estiver a até 9 m de você, ela sofre 4d6 de dano de frio e fica Clumsy 1 até o fim do próximo turno dela.",
+      "id": "18840e13-72f6-4e48-84df-b5a8a30ca853",
+      "kind": "elemental",
+      "cardId": "72a94abe-7745-4c34-a0ec-1a0a1e1c9aa1"
+    },
+    {
+      "title": "Lua branca",
+      "element": "Gelatroz",
+      "level": 13,
+      "action": "3 ações",
+      "traits": "Gelatroz, Frio, Manipulate",
+      "body": "Você manifesta uma intensa nevasca e onda de frio em uma emanação de 24m ao seu redor. Toda criatura na área deve realizar um Teste de Resistência de Fortitude. A área se torna terreno difícil por 1 minuto, e você não pode utilizar esse talento novamente até suas próximas preparações diárias.\n\n> **Sucesso crítico:** A criatura não é afetada\n> **Sucesso:** A criatura sofre 7d6 de dano de frio.\n> **Falha:** A criatura sofre 14d6 de dano de frio e fica Clumsy 2.\n> **Falha crítica:** A criatura sofre 17d6 de dano de frio, fica Clumsy 3 e Imobilizada até o final do próximo turno dela.",
+      "id": "389a2d14-1773-40d9-b0a2-0766898a0bc4",
+      "kind": "elemental",
+      "cardId": "1b147292-35d0-4c7c-ad3a-2f362337ead8"
+    },
+    {
+      "title": "Destruir e depois estagnar",
+      "element": "Gelatroz",
+      "level": 17,
+      "action": "Ação livre",
+      "traits": "Gelatroz, Frio",
+      "body": "Quando você cai para 0 pontos de vida, pode se enclausurar em um bloco de gelo que te torna imune a todo tipo de dano exceto fogo e contundente, que te põem em estado de Morrendo normalmente.\n\nDurante esse estado, você é imune a toda habilidade ou efeitos em área que poderiam lhe afetar. No início de seu próximo turno você retorna com uma quantidade de pontos de vida igual ao seu nível. Uma vez utilizada, você não pode utilizar essa habilidade novamente até suas próximas preparações diárias.",
+      "id": "a69e0fb1-c3db-40ee-a049-e87557c3dd9b",
+      "kind": "elemental",
+      "cardId": "d0e536be-140a-48c3-ac29-f9583ff33da8"
+    },
+    {
+      "title": "Estagnação",
+      "element": "Gelatroz",
+      "level": 17,
+      "action": "3 ações",
+      "traits": "Gelatroz",
+      "body": "Você libera uma onda de frio que congela o próprio tempo. Imediatamente, você realiza três turnos consecutivos de até três ações cada. Resolva o início e o fim de cada turno para você normalmente. Para as demais criaturas, o tempo fica suspenso. Elas ficam Clumsy 4, e seus turnos, reações e durações ficam suspensos até o tempo voltar a correr.\n\nVocê pode afetar outras criaturas durante a pausa. Em cada turno extra, pode usar uma ação ou atividade hostil contra elas. Resolva ataques, salvamentos e efeitos que não causam dano no momento em que ocorrem, mas anote o dano de cada efeito separadamente. As durações dos efeitos que você aplicar a outras criaturas começam a contar quando o tempo voltar.\n\nAo fim do terceiro turno extra, o tempo volta a correr. O Clumsy 4 de Estagnação termina e o dano anotado é aplicado na ordem em que foi causado. A iniciativa então segue de onde parou.",
+      "id": "862b7459-80dc-43b0-b3c1-c38138352508",
+      "kind": "elemental",
+      "cardId": "6f27b22d-9c02-4bef-bed7-158d072b1797"
+    },
+    {
+      "title": "Lâmina de ar",
+      "element": "Ventabruma",
+      "level": 1,
+      "action": "1 ação",
+      "traits": "Ventabruma, Ar",
+      "body": "Você libera uma onda de ar cortante contra uma criatura em até 9m. Realize uma rolagem de Ataque de Elemento. Em um acerto, você causa 5 de dano cortante.\n\n──────────────────────────────\n\n**Melhorias:**\n\n> **Nível 5:** O dano cortante se torna 12, e o alcance aumenta para 12m.\n> **Nível 9:** O dano cortante se torna 18.\n> **Nível 13:** O dano cortante se torna 23.",
+      "id": "22ed7b63-88c4-4dfe-9b01-892dda1e2dd9",
+      "kind": "elemental",
+      "cardId": "02500b50-281f-413a-ad4e-10f3cb8b7aa7"
+    },
+    {
+      "title": "Reflexo dos Ventos",
+      "element": "Ventabruma",
+      "level": 1,
+      "action": "Ação livre",
+      "traits": "Ventabruma",
+      "body": "Quando uma criatura erra uma rolagem de ataque contra você, ou você sucede em um Teste de Resistência de Reflexos, você pode imediatamentar dar Step como ação livre.",
+      "id": "9cf9956f-060e-4b3c-9ae9-9395777e65ab",
+      "kind": "elemental",
+      "cardId": "03a3ef82-e150-4c17-9f1c-7d3578fd4649"
     }
   ],
   "elements": [
@@ -119,7 +416,7 @@
       "name": "Ardoclama",
       "icon": "♨",
       "color": "#f09a70",
-      "notes": "Ardoclama é o elemento da ambição e do consumo pelo fogo. Seus talentos representam uma retaliação consumidora das chamas, causando dano persistente de fogo e até reduzindo atributos inimigos.\n\n![Ardoclama](https://chupacu.x02.me/i/nWEXvB.png)\n\n## Condição Associada: Dano Persistente de Fogo\n\nA condição principal aplicada por Ardoclama é dano persistente de fogo. Um alvo que esteja sofrendo esse tipo de dano é comumente dito que está \"Queimando\". Sempre que uma habilidade mencionar \"queimando\", assuma que se trata de dano persistente de fogo.\n\n## Fagulha Inicial\n\n- Ao obter seu primeiro nível de Ardoclama, você obtém a ação *Base Kinesis*, mas pode utilizá-la apenas em lotes de chamas.\n-  Se você for um conjurador, e Ardoclama for seu elemento principal, toda magia conjurada por você recebe a trait de Fogo e tem seu tipo de dano substituído pelo mesmo."
+      "notes": "Ardoclama é o elemento da ambição e do consumo pelo fogo. Seus talentos representam uma retaliação consumidora das chamas, causando dano persistente de fogo e até reduzindo atributos inimigos.\n\n![Ardoclama](https://chupacu.x02.me/i/nWEXvB.png)\n\n## Condição Associada: Dano Persistente de Fogo\n\nA condição principal aplicada por Ardoclama é dano persistente de fogo. Sempre que uma habilidade mencionar \"queimando\", assuma que se trata de dano persistente de fogo.\n\n## Fagulha Inicial\n- Ao obter seu primeiro nível de Ardoclama, você obtém a ação *Base Kinesis*, mas pode utilizá-la apenas em lotes de chamas.\n-  Se você for um conjurador e Ardoclama for seu elemento principal, toda magia conjurada por você recebe as traits de Ardoclama e tem seu tipo de dano substituído por dano de fogo. Uma magia que cause dano recebe a trait de Fire.\n\n"
     },
     {
       "name": "Gelatroz",
