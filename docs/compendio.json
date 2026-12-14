@@ -34,7 +34,7 @@
       "color": "#deb97d"
     }
   ],
-  "revision": "a5a3d721-c462-4a7a-beff-5d932029b6c8",
+  "revision": "1d0750e2-7326-409b-97d4-135cb831c867",
   "talents": [
     {
       "title": "Palma de Fogo",
@@ -107,11 +107,11 @@
       "element": "Ardoclama",
       "level": 9,
       "action": "",
-      "traits": "Ardoclama,Especialização",
+      "traits": "Especialização, Ardoclama",
       "body": "> As suas chamas se tornam especialmente quentes, adquirindo uma coloração de azul safira.\n Todo dano de fogo que você causa tem seu dado diminuido em um passo (mínimo d4). Em contrapartida, todo dado de dano persistente de fogo aumenta em um passo (máx d12).\n\nAdicionalmente, quando você causa dano de fogo a uma criatura resistente a dano de fogo, você pode escolher causar dano de espírito.",
       "id": "7276c6bf-2655-43df-a3bd-92e4b284e569",
       "kind": "elemental",
-      "cardId": "e8055ed8-2981-483f-988a-ea69481a9c55"
+      "cardId": "cf29bbba-3d32-4d5b-b72f-7c1992f3cd41"
     },
     {
       "title": "Poder interior",
@@ -327,11 +327,11 @@
       "element": "Gelatroz",
       "level": 9,
       "action": "Passiva",
-      "traits": "Gelatroz, Frio",
+      "traits": "Especialização, Gelatroz",
       "body": "> Seu gelo adquire um brilho rubro. Ao se fechar sobre um inimigo, ele se cristaliza e estoura em estilhaços\nSempre que uma técnica de Gelatroz sua deixaria um inimigo Clumsy, substitua essa condição por uma detonação de cristais vermelhos. O inimigo sofre 3d6 de dano de frio se a técnica aplicaria Clumsy 1, ou 4d6 de dano de frio se aplicaria Clumsy 2 ou maior. Os demais efeitos da técnica se resolvem normalmente.\n",
       "id": "6c13db19-04ac-4e31-95f0-087c5e99b665",
       "kind": "elemental",
-      "cardId": "b4f7bca0-e67d-4868-b1b8-0e259eaa9c1d"
+      "cardId": "53bf70b4-b5dc-40eb-aead-3a0848e62994"
     },
     {
       "title": "Espada de zeroth",
@@ -394,10 +394,10 @@
       "level": 1,
       "action": "1 ação",
       "traits": "Ventabruma, Ar",
-      "body": "Você libera uma onda de ar cortante contra uma criatura em até 9m. Realize uma rolagem de Ataque de Elemento. Em um acerto, você causa 5 de dano cortante.\n\n──────────────────────────────\n\n**Melhorias:**\n\n> **Nível 5:** O dano cortante se torna 12, e o alcance aumenta para 12m.\n> **Nível 9:** O dano cortante se torna 18.\n> **Nível 13:** O dano cortante se torna 23.",
+      "body": "Você libera uma onda de ar cortante contra uma criatura em até 9m. Realize uma rolagem de Ataque de Elemento. Em um acerto, você causa 3 de dano cortante.\n\n──────────────────────────────\n\n**Melhorias:**\n\n> **Nível 5:** O dano cortante se torna 9, e o alcance aumenta para 12m.\n> **Nível 9:** O dano cortante se torna 14.\n> **Nível 13:** O dano cortante se torna 18.",
       "id": "22ed7b63-88c4-4dfe-9b01-892dda1e2dd9",
       "kind": "elemental",
-      "cardId": "02500b50-281f-413a-ad4e-10f3cb8b7aa7"
+      "cardId": "7a328ac7-d7b4-4f09-9400-6764b6876808"
     },
     {
       "title": "Reflexo dos Ventos",
@@ -408,7 +408,161 @@
       "body": "Quando uma criatura erra uma rolagem de ataque contra você, ou você sucede em um Teste de Resistência de Reflexos, você pode imediatamentar dar Step como ação livre.",
       "id": "9cf9956f-060e-4b3c-9ae9-9395777e65ab",
       "kind": "elemental",
-      "cardId": "03a3ef82-e150-4c17-9f1c-7d3578fd4649"
+      "cardId": "3080f97b-4041-45d0-9a4c-e4bfe4014682"
+    },
+    {
+      "title": "Leve como uma pena",
+      "element": "Ventabruma",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Ventabruma",
+      "body": "Seus movimentos são acompanhados por pequenas correntes de ar que impulsionam seu corpo.\n\nSempre que você utiliza a ação Step, pode se deslocar 1,5m adicionais.\n\n──────────────────────────────\n\nMelhorias:\n> **Nível 5:** Você se torna imune a terreno difícil não-mágico.",
+      "id": "0f6a2490-4837-4dd4-b248-eb59bf106402",
+      "kind": "elemental",
+      "cardId": "b892f6a4-60ab-406a-ba65-925ab70016c1"
+    },
+    {
+      "title": "A favor do vento",
+      "element": "Ventabruma",
+      "level": 1,
+      "action": "Ação livre",
+      "traits": "Ventabruma",
+      "body": "Você aproveita as correntes de ar para impulsionar seus movimentos. Quando utiliza uma ação de Movimento, aumente o deslocamento daquela ação em 3m.\n",
+      "id": "749762d5-30e4-403e-bf2e-7fc4d94e2ab2",
+      "kind": "elemental",
+      "cardId": "5be34f3b-2849-40de-b3fd-49ef61d6f836"
+    },
+    {
+      "title": "Aeroplanar",
+      "element": "Ventabruma",
+      "level": 1,
+      "action": "Passiva",
+      "traits": "Ventabruma",
+      "body": "Quando você sofrer dano de queda, reduza o dano que você recebe em um valor igual ao seu nível.",
+      "id": "b230b1e4-6798-4f05-8ee0-7baebb069019",
+      "kind": "elemental",
+      "cardId": "fd0a2c77-710b-420b-a575-c821443fa025"
+    },
+    {
+      "title": "Frontdraft",
+      "element": "Ventabruma",
+      "level": 5,
+      "action": "2 ações",
+      "traits": "Ventabruma, Ar, Manipulate",
+      "body": "Você manifesta uma intensa onda de ar em um cone de 4,5m. Toda criatura na área deve realizar um Teste de Resistência de Fortitude.\n\n> **Sucesso:** A criatura é empurrada 1,5m para trás.\n> **Falha:** A criatura é empurrada 3m para trás.\n> **Falha Crítica:** A criatura é empurrada 4,5m para trás.\n\n──────────────────────────────\n\nMelhorias:\n> **Nível 9:** A criatura é empurrada 3m num sucesso; 4,5m num falha numa falha e 6m numa falha crítica.",
+      "id": "a503ee92-0c26-4406-b82e-c35c1372c472",
+      "kind": "elemental",
+      "cardId": "2f9db8c6-fe52-4cb6-ade0-77636ca03e9e"
+    },
+    {
+      "title": "Salto Corrente",
+      "element": "Ventabruma",
+      "level": 5,
+      "action": "2 ações",
+      "traits": "Ventabruma, Move",
+      "body": "Você cria uma corrente ascendente sob seus pés, impulsionando seu corpo para grandes alturas.\n\nVocê salta até 9m em qualquer direção horizontal e até 4,5m verticalmente. Esse movimento não provoca reações que seriam desencadeadas por movimento.\n",
+      "id": "8398ad46-25b5-4dad-b72d-7cc6b70c8156",
+      "kind": "elemental",
+      "cardId": "547966f3-84f9-4b5f-ae6a-b8abd5d2eb8b"
+    },
+    {
+      "title": "Escudo contracorrente",
+      "element": "Ventabruma",
+      "level": 5,
+      "action": "Passiva",
+      "traits": "Ventabruma",
+      "body": "O ar parece levemente mais intenso ao seu redor, desviando projéteis e dificultando que seus adversários alcancem você.\n\nEnquanto não estiver com a condição Immobilized, você recebe +1 de bônus de circunstância na CA contra ataques à distância;\n\n──────────────────────────────\n\nMelhorias:\n\n> **Nìvel 9:** O bônus de circunstância é +2",
+      "id": "8cc5659c-e985-4495-b15f-2edd4f8a7d93",
+      "kind": "elemental",
+      "cardId": "ef575645-c524-4d5b-bf5a-993649db8ddb"
+    },
+    {
+      "title": "Repulsão",
+      "element": "Ventabruma",
+      "level": 5,
+      "action": "1 ação",
+      "traits": "Ventabruma",
+      "body": "Você manifesta uma corrente circular de ar ao seu redor, repelindo criaturas que tentam se aproximar. Até o início do seu próximo turno, a primeira criatura que entrar em um espaço adjacente a você deve realizar um Teste de Resistência de Fortitude.\n\n> **Sucesso:** Nada acontece.\n> **Falha:** A criatura é empurrada 1,5m para longe de você.\n> **Falha Crítica:** A criatura é empurrada 3m para longe de você.\n\n──────────────────────────────\n\nMelhorias:\n\n> **Nìvel 9:** O efeito dura até o final do seu próximo turno.",
+      "id": "32b6e996-0bb5-4192-87c8-06fdbe1d71c6",
+      "kind": "elemental",
+      "cardId": "fde3afd8-316c-47ba-bcd9-0796368aaa86"
+    },
+    {
+      "title": "Especialização: Vendaval",
+      "element": "Ventabruma",
+      "level": 9,
+      "action": "Passiva",
+      "traits": "Especialização, Ventabruma",
+      "body": "> Suas correntes de ar se tornam excepcionalmente poderosas, capazes de deslocar até mesmo criaturas de grande porte. \n\nSua velocidade de deslocamento máximo passa a ser permanentemente 7,5m e não pode ser aumentada por nenhum bônus.\n\nEm contrapartida, sempre que você empurrar uma criatura utilizando uma técnica de Ventabruma, pode empurrá-la 3m adicionais e causar 3 de dano cortante para cada 3m que ela for deslocada.\n",
+      "id": "203eefa4-7d80-49c2-9216-0ef85f1cb240",
+      "kind": "elemental",
+      "cardId": "afe61d76-ecfd-4146-a368-52265b2428aa"
+    },
+    {
+      "title": "Moinho de vento",
+      "element": "Ventabruma",
+      "level": 9,
+      "action": "3 ações",
+      "traits": "Ventabruma, Ar, Manipulate",
+      "body": "Com grande agilidade, você manifesta uma onda de ar ao seu redor. Em uma emanação de 4,5m, toda criatura deve realizar um save de Reflexos.\n\n> **Sucesso:** A criatura não é afetada.\n> **Falha:** A criatura é empurrada 1,5m para trás, sofre 16 de dano contundente e fica Off-Guard.\n> **Falha Crítica:** A criatura é empurrada 3m para trás, sofre 20 de dano contundente, fica Derrubada e Off-guard.\n\n──────────────────────────────\n\nMelhorias:\n> **Nível 13:** O dano contundente se torna 20 em uma falha e 25 em uma falha crítica.",
+      "id": "471f6c6c-7391-465e-9d1e-bf282f76cc4b",
+      "kind": "elemental",
+      "cardId": "8d5d1d54-6c50-4f5b-b08c-a1a6e396b523"
+    },
+    {
+      "title": "Velocidade atmosférica",
+      "element": "Ventabruma",
+      "level": 9,
+      "action": "Passiva",
+      "traits": "Ventabruma",
+      "body": "Você está permanentemente Quickened. Você pode usar essa ação extra somente para dar Step, Stride ou utilizar uma habilidade de ventabruma.",
+      "id": "17c98be0-9c64-42a4-899b-7e24293f6a5c",
+      "kind": "elemental",
+      "cardId": "11950758-25ce-4783-978c-be1fbe4cd195"
+    },
+    {
+      "title": "Chute Vorpal",
+      "element": "Ventabruma",
+      "level": 13,
+      "action": "2 ações",
+      "traits": "Ventabruma, Ar, Manipulate",
+      "body": "Através de um chute extremamente poderoso, você lança uma feixe de ar comprimido de som estrondoso em uma linha de 9m. Toda criatura na área deve realizar um Teste de Resistência de Reflexos.\n\n> **Sucesso:** Nada acontece.\n> **Falha:** A criatura sofre 22 de dano perfurante e 4 de dano de sangramento persistente, e por fim é empurrada 4,5m para trás ao longo da linha. Se ela se chocar com outra criatura devido ao movimento forçado, sofre 10 de dano contundente adicional.\n> **Falha Crítica:** Assim como falha, mas a criatura sofre 30 de dano perfurante e é empurrada 9m para trás.",
+      "id": "f040e9e1-2b64-4adb-99ec-6112e0ac82b7",
+      "kind": "elemental",
+      "cardId": "9cb17d8d-cbd3-448a-bd9d-2f1f8d425c40"
+    },
+    {
+      "title": "Vanish Upon the Breeze",
+      "element": "Ventabruma",
+      "level": 13,
+      "action": "Passiva",
+      "traits": "Ventabruma",
+      "body": "Quando uma criatura erra um ataque contra você ou você obtém sucesso em um Teste de Resistência de Reflexos, você se torna Concealed até o início do seu próximo turno e pode imediatamente utilizar Step como uma ação livre. Um Step provocado por esse talento só pode ser utilizado uma vez por rodada.",
+      "id": "8f87f95e-11fa-46c7-9629-702f44768b0d",
+      "kind": "elemental",
+      "cardId": "a5a67c4f-a9dd-4730-8d6f-b99d7b123f2b"
+    },
+    {
+      "title": "Terror dos luzídios",
+      "element": "Ventabruma",
+      "level": 17,
+      "action": "3 ações",
+      "traits": "Ventabruma, Ar, Manipulate",
+      "body": "Você manifesta uma tempestade incessante de ar em uma emanação de 32m centrada em si, que permanece por 1 minuto.\n\nEnquanto a tempestade estiver ativa:\n- Todas as rolagens de ataque à distância realizadas dentro da área sofrem –2 de penalidade de circunstância.\n- Toda criatura dentro da área deve realizar um Teste de Resistência de Fortitude no início de cada um de seus turnos. Em uma falha, é empurrada 3m para longe de você e sofre 12 de dano contundente.",
+      "id": "173451f7-4302-419b-832c-534281c80235",
+      "kind": "elemental",
+      "cardId": "57f94c7e-61fd-4582-ab44-c432bfedac86"
+    },
+    {
+      "title": "Liberdade absoluta",
+      "element": "Ventabruma",
+      "level": 17,
+      "action": "Ação livre",
+      "traits": "Ventabruma, Ar, Manipulate",
+      "body": "Seu corpo acompanha as correntes de ar com tamanha naturalidade que forças externas dificilmente conseguem restringir seus movimentos.\n\nVocê recebe +2 de bônus circunstancial em testes e CDs de resistência contra efeitos que tentariam empurrá-lo, puxá-lo, derrubá-lo ou imobilizá-lo.\n\nAdicionalmente, no início de cada um de seus turnos, você pode remover automaticamente de si as condições Grabbed, Restrained e Immobilized como uma ação livre e dar Stride como parte dessa ação.",
+      "id": "c43fee8b-d18f-48b0-b6e7-edb3ddfaf324",
+      "kind": "elemental",
+      "cardId": "e3d0a27a-79b7-43fd-a6af-e7e6ab7a4b31"
     }
   ],
   "elements": [
