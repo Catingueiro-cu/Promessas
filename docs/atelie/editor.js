@@ -4,11 +4,11 @@ const themes = {
   Ardoclama: ['#843c29','#ad7659','#fff3d9','#efe0c3','radial-gradient(ellipse at 0 0,#65301e78,transparent 19%),radial-gradient(ellipse at 100% 100%,#65301e70,transparent 17%)'],
   Gelatroz: ['#285575','#6d97ae','#f4fbff','#dbeaf3','repeating-linear-gradient(132deg,#588bab19 0 1px,transparent 2px 27px)'],
   Ventabruma: ['#2d6558','#709486','#f3fcf2','#e1eee2','repeating-radial-gradient(ellipse at 115% 48%,transparent 0 31px,#417b691e 32px 33px,transparent 34px 49px)'],
-  Trovassombro: ['#735800','#ba8e24','#fffbea','#f2e1aa','radial-gradient(circle at 10% 12%,#ac790084 0 1px,transparent 3px),radial-gradient(circle at 92% 66%,#b4810084 0 2px,transparent 4px),linear-gradient(133deg,transparent 79%,#c7900058 79.4% 79.8%,transparent 80.2%),linear-gradient(30deg,transparent 87%,#c7900050 87.4% 87.8%,transparent 88.2%)'],
+  Trovassombro: ['#49305f','#8050a8','#fbf7ff','#e8dcf2','radial-gradient(circle at 10% 12%,#8050a884 0 1px,transparent 3px),radial-gradient(circle at 92% 66%,#8050a884 0 2px,transparent 4px),linear-gradient(133deg,transparent 79%,#8050a858 79.4% 79.8%,transparent 80.2%),linear-gradient(30deg,transparent 87%,#8050a850 87.4% 87.8%,transparent 88.2%)'],
   Ferrovítreo: ['#414141','#838383','#f7f7f7','#e0e0e0','repeating-linear-gradient(45deg,#4d4d4d18 0 1px,transparent 2px 12px)'],
   Lacerangue: ['#941b24','#bc5155','#fff4ef','#f0d8d4','radial-gradient(ellipse 4px 7px at 93% 13%,#a2152659 55%,transparent 82%),radial-gradient(ellipse 2px 4px at 96% 17%,#a215265b 50%,transparent 85%),radial-gradient(ellipse 7px 4px at 5% 93%,#9c152a52 62%,transparent 90%),radial-gradient(circle 3px at 8% 90%,#a2152657 50%,transparent 90%),radial-gradient(ellipse at 0 100%,#a2152628,transparent 15%)'],
   Lumivério: ['#775912','#aa8a40','#fffbed','#f6ebc7','repeating-conic-gradient(from 15deg at 100% 0,#bd90291c 0 4deg,transparent 4deg 18deg)'],
-  Umbranima: ['#453d59','#82748e','#f6f2f9','#e3dce9','radial-gradient(ellipse at 0 80%,#4c39544d,transparent 27%),radial-gradient(ellipse at 100% 0,#4c395449,transparent 25%)']
+  Umbranima: ['#171717','#555555','#ffffff','#e5e5e5','radial-gradient(ellipse at 0 80%,#1717174d,transparent 27%),radial-gradient(ellipse at 100% 0,#17171749,transparent 25%)']
 };
 const metalHues = {
   Ardoclama: -21, Gelatroz: 165, Ventabruma: 94, Trovassombro: 15,
@@ -118,14 +118,17 @@ function renderFrame() {
     return;
   }
   frameReady = Promise.resolve();
-  const customMetal = { Ardoclama: ['ardoclama', '#ff792e'], Lacerangue: ['lacerangue', '#f24242'], Umbranima: ['umbranima', '#514b79'], Trovassombro: ['trovassombro', '#c8b130'] }[select.value];
+  const customMetal = { Ardoclama: ['ardoclama', '#ff792e'], Lacerangue: ['lacerangue', '#f24242'], Umbranima: ['umbranima', '#171717'], Trovassombro: ['trovassombro', '#8050a8'] }[select.value];
   for (const [selector, asset] of frameAssets) {
-    const source = customMetal ? asset + '-' + customMetal[0] + '.webp' : asset + '.png';
-    setMetalSource(selector, source);
+    setMetalSource(selector, asset + '.png');
   }
   card.querySelector('.frame-bridge').style.background = customMetal
-    ? 'linear-gradient(#39251a, ' + customMetal[1] + ' 43%, #ffe3bf 51%, ' + customMetal[1] + ' 64%, #39251a)'
+    ? 'linear-gradient(#282424, ' + customMetal[1] + ' 43%, #fff4df 51%, ' + customMetal[1] + ' 64%, #282424)'
     : '';
+  if (customMetal) {
+    frameReady = Promise.all(frameAssets.map(([selector, asset]) => tintFrame(selector, asset, customMetal[1], revision)));
+    frameReady.catch(() => { if (revision === frameRevision) document.querySelector('.status').textContent = 'Falha ao carregar a moldura.'; });
+  }
   const hue = metalHues[select.value];
   card.style.setProperty('--metal-filter', customMetal || select.value === 'Técnica Geral' ? 'none' : hue === undefined ? 'grayscale(1)' :
     'grayscale(1) sepia(.4) hue-rotate(' + hue + 'deg) saturate(1.4375)');
