@@ -323,7 +323,8 @@ const actionPaths = {
   '1': ['M 2 10 L 5 7 L 8 10 L 5 13 Z M 5 4 L 9 0 L 19 10 L 9 20 L 5 16 L 11 10 Z', 20],
   '2': ['M 2 10 L 5 7 L 8 10 L 5 13 Z M 5 4 L 9 0 L 19 10 L 9 20 L 5 16 L 11 10 Z M 18 4 L 22 0 L 32 10 L 22 20 L 18 16 L 24 10 Z', 33],
   '3': ['M 2 10 L 5 7 L 8 10 L 5 13 Z M 5 4 L 9 0 L 19 10 L 9 20 L 5 16 L 11 10 Z M 18 4 L 22 0 L 32 10 L 22 20 L 18 16 L 24 10 Z M 31 4 L 35 0 L 45 10 L 35 20 L 31 16 L 37 10 Z', 46],
-  free: ['M 2 10 L 5 7 L 8 10 L 5 13 Z M 6 4 L 9 1 L 18 10 L 9 19 L 6 16 L 12 10 Z', 20, true]
+  free: ['M 2 10 L 5 7 L 8 10 L 5 13 Z M 6 4 L 9 1 L 18 10 L 9 19 L 6 16 L 12 10 Z', 20, true],
+  reaction: ['M 4 8 A 7 7 0 1 1 5 14 M 4 8 L 4 3 M 4 8 L 9 8', 20, true]
 };
 actions.addEventListener('change', () => {
   const icon = actionPaths[actions.value];
@@ -660,7 +661,7 @@ window.addEventListener('message', async event => {
         {version:1, fields:{...defaultFields}, sizes:[], assets:{}};
       if (draft.fields.rules !== talent.body) draft.sizes = [];
       const actionsByLabel = {
-        '1 ação':'1', '2 ações':'2', '3 ações':'3', 'Ação livre':'free', 'Passivo':'passive', 'Passiva':'passive',
+        '1 ação':'1', '2 ações':'2', '3 ações':'3', 'Ação livre':'free', 'Reação':'reaction', 'Passivo':'passive', 'Passiva':'passive',
       };
       Object.assign(draft.fields, {
         name:talent.title, rules:talent.body, tier:String(talent.level), traits:talent.traits ?? '',
