@@ -56,10 +56,20 @@ function loadImages(draft) {
 }
 
 async function ensureDraft() {
+  const published = await readPublished();
   let draft = await draftOperation();
   if (!draft) {
-    const catalog = await readPublished();
-    draft = await draftOperation(existing => existing ?? {catalog,files:{},baseRevision:catalog.revision});
+    draft = await draftOperation(existing => existing ?? {catalog:published,files:{},baseRevision:published.revision});
+  } else {
+    // Keep the Studio's local draft, but always inherit the published element palette.
+    const colors = new Map(published.elements.map(element => [element.name, element.color]));
+    const elements = draft.catalog.elements.map(element => {
+      const color = colors.get(element.name);
+      return color && color !== element.color ? {...element, color} : element;
+    });
+    if (elements.some((element, index) => element !== draft.catalog.elements[index])) {
+      draft = await draftOperation(current => ({...current, catalog:{...current.catalog, elements}}));
+    }
   }
   localDraft = draft;
   loadImages(draft);
